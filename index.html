@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OccupySaaS — They laid us off. We're rebuilding their SaaS.</title>
-  <meta name="description" content="OccupySaaS is a protest movement in code: laid-off developers building clean-room, open-source, drop-in replacements for the SaaS giants. First up: ZeroAuthy (Auth0) and SalesCompel (Salesforce).">
+  <meta name="description" content="OccupySaaS is a protest movement in code: laid-off developers building clean-room, open-source, drop-in replacements for the SaaS giants. First up: ZeroAuthy (Auth0), SalesCompel (Salesforce) and SignXLine (DocuSign).">
   <link rel="canonical" href="https://occupysaas.com/">
   <meta property="og:url" content="https://occupysaas.com/">
   <meta name="theme-color" content="#111111">
@@ -80,7 +80,7 @@
             <a class="btn btn--ghost" href="#join">Join the occupation</a>
           </div>
           <p class="hero__news">
-            <strong>New:</strong> <a href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0-rc.1">ZeroAuthy v1.0.0-rc.1 is out</a>
+            <strong>New:</strong> <a href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0-rc.3.2">ZeroAuthy v1.0.0-rc.3.2 is out</a> &middot; <a href="https://github.com/occupysaas/signxline">SignXLine joins the occupation</a>
           </p>
         </div>
         <div class="hero__logo">
@@ -201,17 +201,17 @@
       <div class="wrap">
         <div class="section__head reveal">
           <span class="kicker">First releases</span>
-          <h2>Two towers<br><span class="brush">occupied.</span></h2>
+          <h2>Three towers<br><span class="brush">occupied.</span></h2>
           <p class="lede">
-            Identity and CRM: the two subscriptions almost every company pays for and almost nobody loves.
-            ZeroAuthy has shipped its first release candidate, SalesCompel is still early, and both welcome contributors today.
+            Identity, CRM and e-signatures: subscriptions almost every company pays for and almost nobody loves.
+            ZeroAuthy is on its third release candidate, SalesCompel and SignXLine are still early, and all three welcome contributors today.
           </p>
         </div>
 
         <div class="projects">
           <article class="project reveal">
             <div class="project__top">
-              <span class="badge">Release candidate · v1.0.0-rc.1</span>
+              <span class="badge">Release candidate · v1.0.0-rc.3.2</span>
               <span>Go</span>
             </div>
             <div class="project__body">
@@ -219,18 +219,19 @@
               <div class="project__vs">Replaces <s>Auth0</s></div>
               <p>
                 A self-hostable identity server that speaks the Auth0 APIs. Point an existing Auth0 SDK at a ZeroAuthy
-                tenant domain and log in. The first release candidate is an early preview that covers what most Auth0
+                tenant domain and log in. The release candidates are an early preview that covers what most Auth0
                 tenants use.
               </p>
               <ul class="checks">
-                <li>Authentication API, hosted login, MFA &amp; passwordless</li>
+                <li>Authentication API, hosted login, MFA, passkeys &amp; passwordless</li>
+                <li>SAML, WS-Federation, enterprise connections &amp; SCIM</li>
                 <li>Management API &amp; admin console</li>
                 <li>OpenID Certified: Basic, Config &amp; Form Post OP</li>
                 <li>Tested with node-auth0, the Auth0 CLI &amp; Deploy CLI, auth0-react, nextjs-auth0 &amp; more</li>
               </ul>
               <p class="project__gaps">
-                <strong>Not in this release:</strong> WebAuthn, passkeys, SAML, WS-Federation, enterprise directories, CIBA, JAR and token exchange.
-                <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0-rc.1/docs/compatibility.md">Full compatibility notes</a>
+                <strong>Not in this release:</strong> Guardian push and Duo, implicit and hybrid flows, front-channel logout, mutual TLS, a native LDAP bind and Classic Login.
+                <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0-rc.3.2/docs/compatibility.md">Full compatibility notes</a>
               </p>
 <pre class="term"><span class="c"># try the release candidate (self-signed TLS, for testing only)</span>
 <span class="p">$ </span>docker run -d --name zeroauthy -p 8443:8443 \
@@ -241,12 +242,12 @@
   -e ZEROAUTHY_SERVER__TLS_SELF_SIGNED_CA_FILE=/data/ca.pem \
   -e ZEROAUTHY_SECURITY__MASTER_KEY="$(openssl rand -base64 32)" \
   -e <!--email_off-->ZEROAUTHY_BOOTSTRAP__ADMIN_EMAIL=you@example.com<!--/email_off--> \
-  ghcr.io/occupysaas/zeroauthy:1.0.0-rc.1</pre>
+  ghcr.io/occupysaas/zeroauthy:1.0.0-rc.3.2</pre>
               <div class="tags">
                 <span class="tag">SQLite</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">gRPC plugins</span><span class="tag">Apache-2.0</span>
               </div>
               <div class="project__foot">
-                <a class="btn btn--red" href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0-rc.1">Get v1.0.0-rc.1</a>
+                <a class="btn btn--red" href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0-rc.3.2">Get v1.0.0-rc.3.2</a>
                 <a class="btn" href="https://github.com/occupysaas/zeroauthy">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="zeroauthy">313</span> stars</span></a>
                 <a class="btn btn--ghost" href="https://github.com/occupysaas/zeroauthy/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
               </div>
@@ -280,6 +281,38 @@
               <div class="project__foot">
                 <a class="btn" href="https://github.com/occupysaas/salescompel">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="salescompel">270</span> stars</span></a>
                 <a class="btn btn--ghost" href="https://github.com/occupysaas/salescompel/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+              </div>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project__top">
+              <span class="badge">Early · in the open</span>
+              <span>Rust</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__name">Sign<span class="red">XLine</span></h3>
+              <div class="project__vs">Replaces <s>DocuSign</s></div>
+              <p>
+                An e-signature platform that is wire-compatible with the DocuSign eSignature REST API v2.1. An app built
+                on DocuSign's official eSignature SDKs should only need a new OAuth base path, REST base path and
+                credentials. It is in early development and not ready for production use.
+              </p>
+              <ul class="checks">
+                <li>Targets the eSignature REST API v2.1</li>
+                <li>Works with the official, unmodified SDKs</li>
+                <li>Roadmap split into paths contributors can claim</li>
+                <li>Compatibility matrix &amp; recorded decisions</li>
+              </ul>
+<pre class="term"><span class="c"># build and test from source</span>
+<span class="p">$ </span>make dev
+<span class="p">$ </span>make test</pre>
+              <div class="tags">
+                <span class="tag">Rust</span><span class="tag">REST</span><span class="tag">e-signature</span><span class="tag">Apache-2.0</span>
+              </div>
+              <div class="project__foot">
+                <a class="btn" href="https://github.com/occupysaas/signxline">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="signxline">0</span> stars</span></a>
+                <a class="btn btn--ghost" href="https://github.com/occupysaas/signxline/blob/main/docs/paths/README.md">Claim a path</a>
+                <a class="btn btn--ghost" href="https://github.com/occupysaas/signxline/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
               </div>
             </div>
           </article>
@@ -323,6 +356,11 @@
             <span class="target__status">● Occupied</span>
             <h3>CRM</h3>
             <p>SalesCompel &mdash; Salesforce-compatible records and REST API.</p>
+          </div>
+          <div class="target target--live">
+            <span class="target__status">● Occupied</span>
+            <h3>E-signatures</h3>
+            <p>SignXLine &mdash; DocuSign-compatible eSignature REST API.</p>
           </div>
           <div class="target">
             <span class="target__status">○ Proposed</span>
@@ -411,10 +449,20 @@
             <strong>SalesCompel joins the occupation</strong>
             <p>The second tower. More to come &mdash; decided in the open.</p>
           </li>
-          <li class="now">
+          <li>
             <time datetime="2026-11-04">4 Nov 2026</time>
             <strong>ZeroAuthy v1.0.0-rc.1</strong>
             <p>The first release candidate: binaries and a container image anyone can run today.</p>
+          </li>
+          <li>
+            <time datetime="2026-11-07">7 Nov 2026</time>
+            <strong>SignXLine joins the occupation</strong>
+            <p>The third tower: a clean-room, Rust rebuild of the e-signature API.</p>
+          </li>
+          <li class="now">
+            <time datetime="2026-12-07">7 Dec 2026</time>
+            <strong>ZeroAuthy v1.0.0-rc.3.2</strong>
+            <p>Passkeys, SAML, WS-Federation and more since rc.1, plus accessibility fixes in the console and hosted login.</p>
           </li>
         </ol>
       </div>
@@ -561,9 +609,9 @@
           <details>
             <summary>Is it production-ready?</summary>
             <div>
-              <p>Not yet. ZeroAuthy's first release candidate, v1.0.0-rc.1, is an early preview, and its
-              <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0-rc.1/docs/compat/matrix.md">compatibility matrix</a>
-              lists the gaps. SalesCompel is earlier still, and its README says exactly which features work today.
+              <p>Not yet. ZeroAuthy's latest release candidate, v1.0.0-rc.3.2, is an early preview, and its
+              <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0-rc.3.2/docs/compatibility.md">compatibility notes</a>
+              list the gaps. SalesCompel and SignXLine are earlier still, and their READMEs say exactly which features work today.
               Try them, break them, and file issues.</p>
             </div>
           </details>
@@ -591,6 +639,7 @@
           <ul>
             <li><a href="https://github.com/occupysaas/zeroauthy">ZeroAuthy</a></li>
             <li><a href="https://github.com/occupysaas/salescompel">SalesCompel</a></li>
+            <li><a href="https://github.com/occupysaas/signxline">SignXLine</a></li>
             <li><a href="https://github.com/occupysaas">All repositories</a></li>
           </ul>
         </div>
