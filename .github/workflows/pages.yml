@@ -16,6 +16,8 @@ concurrency:
 
 jobs:
   build:
+    # The mirror, thomasmeadows/occupysaas-website, does not deploy.
+    if: github.repository == 'occupysaas/website'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

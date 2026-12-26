@@ -21,9 +21,13 @@ python3 -m http.server 8000
 
 ## Publish on GitHub Pages
 
-Settings → Pages → *Deploy from a branch* → `main` / `/ (root)`, then set the
-custom domain to `occupysaas.com` (the `CNAME` file in this repo already does this) and
-tick *Enforce HTTPS* once the certificate is issued.
+A push to `main` of `occupysaas/website` publishes the site with
+`.github/workflows/pages.yml`. In Settings → Pages, the source is *GitHub Actions*
+and the custom domain is `occupysaas.com`. Only one repository can hold the domain,
+and with this source the `CNAME` file does not set it.
+
+If a deploy fails, start a new run (Actions → *Run workflow*) instead of re-running
+the failed one.
 
 DNS at the registrar:
 
