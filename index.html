@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OccupySaaS — They laid us off. We're rebuilding their SaaS.</title>
-  <meta name="description" content="OccupySaaS is a protest movement in code: laid-off developers building clean-room, open-source, drop-in replacements for the SaaS giants. First up: ZeroAuthy (Auth0), SalesCompel (Salesforce) and SignXLine (DocuSign).">
+  <meta name="description" content="OccupySaaS is a protest movement in code: laid-off developers building clean-room, open-source, drop-in replacements for the SaaS giants. First up: ZeroAuthy (Auth0), SalesCompel (Salesforce), SignXLine (DocuSign) and Gidora (Jira).">
   <link rel="canonical" href="https://occupysaas.com/">
   <meta property="og:url" content="https://occupysaas.com/">
   <meta name="theme-color" content="#111111">
@@ -80,7 +80,7 @@
             <a class="btn btn--ghost" href="#join">Join the occupation</a>
           </div>
           <p class="hero__news">
-            <strong>New:</strong> <a href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0-rc.3.2">ZeroAuthy v1.0.0-rc.3.2 is out</a> &middot; <a href="https://github.com/occupysaas/signxline">SignXLine joins the occupation</a>
+            <strong>New:</strong> <a href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0">ZeroAuthy 1.0 is out</a> &middot; <a href="https://github.com/occupysaas/salescompel/releases/tag/v0.1.1">SalesCompel is in beta</a> &middot; <a href="https://github.com/occupysaas/gidora">Gidora joins the occupation</a>
           </p>
         </div>
         <div class="hero__logo">
@@ -201,17 +201,17 @@
       <div class="wrap">
         <div class="section__head reveal">
           <span class="kicker">First releases</span>
-          <h2>Three towers<br><span class="brush">occupied.</span></h2>
+          <h2>Four towers<br><span class="brush">occupied.</span></h2>
           <p class="lede">
-            Identity, CRM and e-signatures: subscriptions almost every company pays for and almost nobody loves.
-            ZeroAuthy is on its third release candidate, SalesCompel and SignXLine are still early, and all three welcome contributors today.
+            Identity, CRM, e-signatures and issue tracking: subscriptions almost every company pays for and almost nobody loves.
+            ZeroAuthy 1.0 is stable, SalesCompel is a usable beta, SignXLine and Gidora are early previews, and all four welcome contributors today.
           </p>
         </div>
 
         <div class="projects">
           <article class="project reveal">
             <div class="project__top">
-              <span class="badge">Release candidate · v1.0.0-rc.3.2</span>
+              <span class="badge">Stable · v1.0.0</span>
               <span>Go</span>
             </div>
             <div class="project__body">
@@ -219,7 +219,7 @@
               <div class="project__vs">Replaces <s>Auth0</s></div>
               <p>
                 A self-hostable identity server that speaks the Auth0 APIs. Point an existing Auth0 SDK at a ZeroAuthy
-                tenant domain and log in. The release candidates are an early preview that covers what most Auth0
+                tenant domain and log in. Version 1.0 is the first stable release and covers what most Auth0
                 tenants use.
               </p>
               <ul class="checks">
@@ -231,24 +231,25 @@
               </ul>
               <p class="project__gaps">
                 <strong>Not in this release:</strong> Guardian push and Duo, implicit and hybrid flows, front-channel logout, mutual TLS, a native LDAP bind and Classic Login.
-                <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0-rc.3.2/docs/compatibility.md">Full compatibility notes</a>
+                <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0/docs/compatibility.md">Full compatibility notes</a>
               </p>
-<pre class="term"><span class="c"># try the release candidate (self-signed TLS, for testing only)</span>
+<pre class="term"><span class="c"># try it (self-signed TLS, for testing only)</span>
 <span class="p">$ </span>docker run -d --name zeroauthy -p 8443:8443 \
   -v zeroauthy-data:/data \
   -e ZEROAUTHY_SERVER__LISTEN=:8443 \
-  -e ZEROAUTHY_SERVER__SYSTEM_HOST=localhost:8443 \
+  -e ZEROAUTHY_SERVER__SYSTEM_HOST=system.localhost:8443 \
   -e ZEROAUTHY_SERVER__TLS_SELF_SIGNED=true \
   -e ZEROAUTHY_SERVER__TLS_SELF_SIGNED_CA_FILE=/data/ca.pem \
   -e ZEROAUTHY_SECURITY__MASTER_KEY="$(openssl rand -base64 32)" \
-  -e <!--email_off-->ZEROAUTHY_BOOTSTRAP__ADMIN_EMAIL=you@example.com<!--/email_off--> \
-  ghcr.io/occupysaas/zeroauthy:1.0.0-rc.3.2</pre>
+  ghcr.io/occupysaas/zeroauthy:1.0.0
+<span class="c"># prints a one-time link for your console account</span>
+<span class="p">$ </span>docker exec zeroauthy zeroauthy admin create --email <!--email_off-->you@example.com<!--/email_off--></pre>
               <div class="tags">
                 <span class="tag">SQLite</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">gRPC plugins</span><span class="tag">Apache-2.0</span>
               </div>
               <div class="project__foot">
-                <a class="btn btn--red" href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0-rc.3.2">Get v1.0.0-rc.3.2</a>
-                <a class="btn" href="https://github.com/occupysaas/zeroauthy">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="zeroauthy">313</span> stars</span></a>
+                <a class="btn btn--red" href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0">Get v1.0.0</a>
+                <a class="btn" href="https://github.com/occupysaas/zeroauthy">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="zeroauthy">751</span> stars</span></a>
                 <a class="btn btn--ghost" href="https://github.com/occupysaas/zeroauthy/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
               </div>
             </div>
@@ -256,38 +257,47 @@
 
           <article class="project reveal">
             <div class="project__top">
-              <span class="badge">Early · in the open</span>
+              <span class="badge">Beta · v0.1.1</span>
               <span>Go · Vue · TypeScript</span>
             </div>
             <div class="project__body">
               <h3 class="project__name">Sales<span class="red">Compel</span></h3>
               <div class="project__vs">Replaces <s>Salesforce</s></div>
               <p>
-                A free, open-source Salesforce replacement with a tenant-isolated Go/PostgreSQL core, a Vue record
-                editor, and a compatibility laboratory that checks behaviour against Salesforce's public API contract.
+                A self-hosted sales CRM that speaks the Salesforce APIs, so the Salesforce CLI, JSforce and
+                simple-salesforce connect to it. We put it at about 50% parity with Salesforce, and it is already
+                very usable for new teams and simple orgs.
               </p>
               <ul class="checks">
-                <li>Persistent Account &amp; Contact CRUD</li>
-                <li>Object <code>describe</code> and limited queries</li>
-                <li>External-ID upsert &amp; bearer authentication</li>
-                <li>OpenAPI 3.2 REST contract &amp; offline test lab</li>
+                <li>Leads, accounts, opportunities, quotes, campaigns &amp; forecasts</li>
+                <li>Reports &amp; dashboards, in five languages</li>
+                <li>OAuth, REST, SOQL, Bulk API 2.0, and parts of SOAP &amp; the Metadata API</li>
+                <li>Custom objects, formulas, validation rules, sharing, flows &amp; approvals</li>
+                <li>Migration tools with a dry run that names what won't carry over</li>
               </ul>
-<pre class="term"><span class="c"># run the compatibility laboratory</span>
-<span class="p">$ </span>npm ci --prefix compat/clients/node --ignore-scripts
-<span class="p">$ </span>npm --prefix compat/clients/node run check</pre>
+              <p class="project__gaps">
+                <strong>Not in this release:</strong> Apex, Lightning components, Aura and Visualforce don't run, flows run in part, and service, contract and order objects are missing.
+                <a href="https://github.com/occupysaas/salescompel/blob/v0.1.1/docs/compatibility.md">Full compatibility notes</a>
+              </p>
+<pre class="term"><span class="c"># try it on your own machine</span>
+<span class="p">$ </span>git clone https://github.com/occupysaas/salescompel.git
+<span class="p">$ </span>cd salescompel
+<span class="p">$ </span>cp .env.example .env   <span class="c"># then fill in every password</span>
+<span class="p">$ </span>docker compose up -d</pre>
               <div class="tags">
                 <span class="tag">PostgreSQL</span><span class="tag">Multi-tenant</span><span class="tag">REST</span><span class="tag">i18n</span><span class="tag">Apache-2.0</span>
               </div>
               <div class="project__foot">
-                <a class="btn" href="https://github.com/occupysaas/salescompel">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="salescompel">270</span> stars</span></a>
+                <a class="btn btn--red" href="https://github.com/occupysaas/salescompel/releases/tag/v0.1.1">Get v0.1.1</a>
+                <a class="btn" href="https://github.com/occupysaas/salescompel">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="salescompel">692</span> stars</span></a>
                 <a class="btn btn--ghost" href="https://github.com/occupysaas/salescompel/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
               </div>
             </div>
           </article>
           <article class="project reveal">
             <div class="project__top">
-              <span class="badge">Early · in the open</span>
-              <span>Rust</span>
+              <span class="badge">Preview · v0.1.0-rc.2</span>
+              <span>Rust · TypeScript</span>
             </div>
             <div class="project__body">
               <h3 class="project__name">Sign<span class="red">XLine</span></h3>
@@ -295,24 +305,67 @@
               <p>
                 An e-signature platform that is wire-compatible with the DocuSign eSignature REST API v2.1. An app built
                 on DocuSign's official eSignature SDKs should only need a new OAuth base path, REST base path and
-                credentials. It is in early development and not ready for production use.
+                credentials. The second preview signs envelopes from start to finish. It is not ready for production use.
               </p>
               <ul class="checks">
-                <li>Targets the eSignature REST API v2.1</li>
-                <li>Works with the official, unmodified SDKs</li>
-                <li>Roadmap split into paths contributors can claim</li>
-                <li>Compatibility matrix &amp; recorded decisions</li>
+                <li>Signing on computers &amp; phones, by email or embedded in your app</li>
+                <li>Sealed PDFs with a certificate of completion</li>
+                <li>OAuth, envelopes, 18 tab types &amp; Connect webhooks</li>
+                <li>Tested with DocuSign's own Node, Python, Java &amp; C# examples, unchanged</li>
               </ul>
+              <p class="project__gaps">
+                <strong>Not in this release:</strong> templates, in-person signing, signing groups, and SMS or ID checks.
+                <a href="https://github.com/occupysaas/signxline/blob/main/docs/compat/matrix.md">Compatibility matrix</a>
+              </p>
 <pre class="term"><span class="c"># build and test from source</span>
 <span class="p">$ </span>make dev
 <span class="p">$ </span>make test</pre>
               <div class="tags">
-                <span class="tag">Rust</span><span class="tag">REST</span><span class="tag">e-signature</span><span class="tag">Apache-2.0</span>
+                <span class="tag">SQLite</span><span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">e-signature</span><span class="tag">Apache-2.0</span>
               </div>
               <div class="project__foot">
-                <a class="btn" href="https://github.com/occupysaas/signxline">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="signxline">0</span> stars</span></a>
+                <a class="btn btn--red" href="https://github.com/occupysaas/signxline/releases/tag/v0.1.0-rc.2">Get v0.1.0-rc.2</a>
+                <a class="btn" href="https://github.com/occupysaas/signxline">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="signxline">14</span> stars</span></a>
                 <a class="btn btn--ghost" href="https://github.com/occupysaas/signxline/blob/main/docs/paths/README.md">Claim a path</a>
                 <a class="btn btn--ghost" href="https://github.com/occupysaas/signxline/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+              </div>
+            </div>
+          </article>
+          <article class="project reveal">
+            <div class="project__top">
+              <span class="badge">Preview · v0.2.0-rc.1</span>
+              <span>Go · Vue · TypeScript</span>
+            </div>
+            <div class="project__body">
+              <h3 class="project__name">Gid<span class="red">ora</span></h3>
+              <div class="project__vs">Replaces <s>Jira</s></div>
+              <p>
+                An issue tracker that aims to work with clients written for the Jira Cloud REST API. It is an early
+                preview made for feedback, so don't use it for sensitive data or expose it to the internet yet.
+              </p>
+              <ul class="checks">
+                <li>Projects, issues, boards, backlogs &amp; sprints</li>
+                <li>Custom workflows, fields &amp; permission schemes</li>
+                <li>JQL search, attachments &amp; notifications</li>
+                <li>Single sign-on with OpenID Connect, such as ZeroAuthy</li>
+                <li>Tested with the unmodified jira-cli</li>
+              </ul>
+              <p class="project__gaps">
+                <strong>Not in this release:</strong> most of the Jira REST API, sub-tasks, issue links, reports, webhooks and Jira import.
+                <a href="https://github.com/occupysaas/gidora/blob/main/docs/known-gaps.md">Known gaps</a>
+              </p>
+<pre class="term"><span class="c"># start it, then load the demo (it prints how to sign in)</span>
+<span class="p">$ </span>git clone https://github.com/occupysaas/gidora.git
+<span class="p">$ </span>cd gidora
+<span class="p">$ </span>docker compose up -d --build
+<span class="p">$ </span>docker compose run --rm gidora demo</pre>
+              <div class="tags">
+                <span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">JQL</span><span class="tag">i18n</span><span class="tag">Apache-2.0</span>
+              </div>
+              <div class="project__foot">
+                <a class="btn btn--red" href="https://github.com/occupysaas/gidora/releases/tag/v0.2.0-rc.1">Get v0.2.0-rc.1</a>
+                <a class="btn" href="https://github.com/occupysaas/gidora">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="gidora">0</span> stars</span></a>
+                <a class="btn btn--ghost" href="https://github.com/occupysaas/gidora/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
               </div>
             </div>
           </article>
@@ -355,22 +408,22 @@
           <div class="target target--live">
             <span class="target__status">● Occupied</span>
             <h3>CRM</h3>
-            <p>SalesCompel &mdash; Salesforce-compatible records and REST API.</p>
+            <p>SalesCompel &mdash; a Salesforce-compatible sales CRM and APIs.</p>
           </div>
           <div class="target target--live">
             <span class="target__status">● Occupied</span>
             <h3>E-signatures</h3>
             <p>SignXLine &mdash; DocuSign-compatible eSignature REST API.</p>
           </div>
+          <div class="target target--live">
+            <span class="target__status">● Occupied</span>
+            <h3>Issue Tracking</h3>
+            <p>Gidora &mdash; boards, sprints and JQL with a Jira-compatible API.</p>
+          </div>
           <div class="target">
             <span class="target__status">○ Proposed</span>
             <h3>Docs &amp; Wikis</h3>
             <p>Team knowledge bases that don't lock your writing behind a seat licence.</p>
-          </div>
-          <div class="target">
-            <span class="target__status">○ Proposed</span>
-            <h3>Issue Tracking</h3>
-            <p>Tickets, sprints and boards with a compatible API for existing integrations.</p>
           </div>
           <div class="target">
             <span class="target__status">○ Proposed</span>
@@ -459,10 +512,25 @@
             <strong>SignXLine joins the occupation</strong>
             <p>The third tower: a clean-room, Rust rebuild of the e-signature API.</p>
           </li>
-          <li class="now">
+          <li>
             <time datetime="2026-12-07">7 Dec 2026</time>
             <strong>ZeroAuthy v1.0.0-rc.3.2</strong>
             <p>Passkeys, SAML, WS-Federation and more since rc.1, plus accessibility fixes in the console and hosted login.</p>
+          </li>
+          <li>
+            <time datetime="2026-12-23">23 Dec 2026</time>
+            <strong>ZeroAuthy 1.0.0</strong>
+            <p>The first stable release, with a promise about what won't break in 1.x.</p>
+          </li>
+          <li>
+            <time datetime="2026-12-24">24 Dec 2026</time>
+            <strong>SalesCompel 0.1.0</strong>
+            <p>The first release: a sales CRM in the browser that Salesforce clients can connect to.</p>
+          </li>
+          <li class="now">
+            <time datetime="2026-12-25">25 Dec 2026</time>
+            <strong>Gidora joins the occupation</strong>
+            <p>The fourth tower: an issue tracker that follows the Jira Cloud REST API. SignXLine's second preview, with signing from start to finish, is out too.</p>
           </li>
         </ol>
       </div>
@@ -609,9 +677,11 @@
           <details>
             <summary>Is it production-ready?</summary>
             <div>
-              <p>Not yet. ZeroAuthy's latest release candidate, v1.0.0-rc.3.2, is an early preview, and its
-              <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0-rc.3.2/docs/compatibility.md">compatibility notes</a>
-              list the gaps. SalesCompel and SignXLine are earlier still, and their READMEs say exactly which features work today.
+              <p>It depends on the project. ZeroAuthy 1.0 is a stable release; read its
+              <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0/docs/compatibility.md">compatibility notes</a> for the gaps first.
+              SalesCompel is a beta at about 50% parity with Salesforce: very usable for new teams and simple orgs, but check its
+              <a href="https://github.com/occupysaas/salescompel/blob/v0.1.1/docs/compatibility.md">compatibility notes</a> before you move an org.
+              SignXLine and Gidora are early previews and not ready for production.
               Try them, break them, and file issues.</p>
             </div>
           </details>
@@ -640,6 +710,7 @@
             <li><a href="https://github.com/occupysaas/zeroauthy">ZeroAuthy</a></li>
             <li><a href="https://github.com/occupysaas/salescompel">SalesCompel</a></li>
             <li><a href="https://github.com/occupysaas/signxline">SignXLine</a></li>
+            <li><a href="https://github.com/occupysaas/gidora">Gidora</a></li>
             <li><a href="https://github.com/occupysaas">All repositories</a></li>
           </ul>
         </div>
