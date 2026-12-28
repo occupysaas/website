@@ -373,3 +373,13 @@
 .dark [data-theme-toggle] .theme-icon-sun {
   display: inline-block;
 }
+
+/* Christmas snow: a fixed canvas over the page that never takes clicks (assets/js/snow.js) */
+.snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 50;
+}

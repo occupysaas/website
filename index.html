@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>OccupySaaS: Open-source replacements for the SaaS giants</title>
-  <meta name="description" content="OccupySaaS builds clean-room, open-source, drop-in replacements for the SaaS giants. Apache-2.0, self-hosted, and free of per-seat pricing.">
+  <meta name="description" content="Clean-room, open-source, self-hosted replacements for the SaaS giants: ZeroAuthy (Auth0), SalesCompel (Salesforce), SignXLine (DocuSign) and Gidora (Jira).">
   <link rel="canonical" href="https://occupysaas.com/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="OccupySaaS">
@@ -43,7 +43,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261111c">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261228">
 
   <script>
     (function () {
@@ -76,7 +76,7 @@
         },
         "sameAs": [
           "https://github.com/occupysaas",
-          "https://discord.gg/zwP8aP65R"
+          "https://discord.gg/jZYA3r27tG"
         ]
       },
       {
@@ -114,8 +114,34 @@
               "name": "SalesCompel",
               "applicationCategory": "BusinessApplication",
               "operatingSystem": "Linux, macOS, Windows",
-              "description": "A free, open-source Salesforce replacement with a multi-tenant Go and PostgreSQL core.",
+              "description": "A self-hosted sales CRM that speaks the Salesforce APIs.",
               "url": "https://github.com/occupysaas/salescompel",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "SignXLine",
+              "applicationCategory": "BusinessApplication",
+              "description": "An e-signature platform compatible with the DocuSign eSignature REST API.",
+              "url": "https://github.com/occupysaas/signxline",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Gidora",
+              "applicationCategory": "BusinessApplication",
+              "description": "A self-hosted issue tracker that follows the Jira Cloud REST API.",
+              "url": "https://github.com/occupysaas/gidora",
               "license": "https://www.apache.org/licenses/LICENSE-2.0",
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             }
@@ -162,7 +188,7 @@
             "name": "Why Go?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Portability. A Go project compiles to a single self-contained binary, so self-hosting means dropping one file onto a server or into a Docker or Podman image. No installer, no runtime to set up, no tree of shared libraries to keep in sync. The same toolchain cross-compiles for Linux, macOS, Windows, x86 and ARM, and the result fits in a minimal container image."
+              "text": "Portability. A Go project compiles to a single self-contained binary, so self-hosting means dropping one file onto a server or into a Docker or Podman image. No installer, no runtime to set up, no tree of shared libraries to keep in sync. The same toolchain cross-compiles for Linux, macOS, Windows, x86 and ARM, and the result fits in a minimal container image. If you are leaving a SaaS vendor, the replacement should be this easy to carry."
             }
           },
           {
@@ -170,7 +196,7 @@
             "name": "Why not Rust?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nothing is wrong with Rust, and we are not against it. Go was picked for the first projects because it makes the one-file, container-friendly drop-in the default with very little build setup. Rust recreations are welcome. They just have not been made yet. The specs, API contracts and compatibility tests are language-neutral, so a Rust port can be checked against the same SDKs."
+              "text": "Nothing is wrong with Rust, and we are not against it. Go was picked for the first projects because it makes the one-file, container-friendly drop-in the default with very little build setup. Rust can get there too; Go just gets there more simply for the kind of servers we are building. Rust recreations of these projects are welcome. SignXLine is already built in Rust. The specs, API contracts and compatibility tests are language-neutral, so a Rust port can be checked against the same SDKs. If you want to start one, open an issue and say which project."
             }
           },
           {
@@ -178,7 +204,7 @@
             "name": "Is it production-ready?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Not yet. ZeroAuthy's first release candidate, v1.0.0-rc.1, is an early preview, and its compatibility matrix lists the gaps. SalesCompel is earlier still, and its README says exactly which features work today. Try them, break them, and file issues."
+              "text": "It depends on the project. ZeroAuthy 1.0 is a stable release; read its compatibility notes for the gaps first. SalesCompel is a beta at about 50% parity with Salesforce: very usable for new teams and simple orgs, but check its compatibility notes before you move an org. Gidora is a 1.0 release candidate at about 75% feature parity with Jira: usable today, but check its known gaps before you move a team. SignXLine is an early preview and not ready for production. Try them, break them, and file issues."
             }
           },
           {
@@ -211,8 +237,9 @@
           <li><a class="rounded-full px-3 py-2 text-sm font-medium text-ink-2 transition hover:bg-surface-2 hover:text-ink" href="#method">Method</a></li>
           <li><a class="rounded-full px-3 py-2 text-sm font-medium text-ink-2 transition hover:bg-surface-2 hover:text-ink" href="#projects">Projects</a></li>
           <li><a class="rounded-full px-3 py-2 text-sm font-medium text-ink-2 transition hover:bg-surface-2 hover:text-ink" href="#next">Next</a></li>
+          <li><a class="rounded-full px-3 py-2 text-sm font-medium text-ink-2 transition hover:bg-surface-2 hover:text-ink" href="#fund">Fund</a></li>
           <li><a class="rounded-full px-3 py-2 text-sm font-medium text-ink-2 transition hover:bg-surface-2 hover:text-ink" href="#faq">FAQ</a></li>
-          <li><a class="rounded-full px-3 py-2 text-sm font-medium text-ink-2 transition hover:bg-surface-2 hover:text-ink" href="https://discord.gg/zwP8aP65R">Discord</a></li>
+          <li><a class="rounded-full px-3 py-2 text-sm font-medium text-ink-2 transition hover:bg-surface-2 hover:text-ink" href="https://discord.gg/jZYA3r27tG">Discord</a></li>
         </ul>
 
         <div class="flex shrink-0 items-center gap-1.5">
@@ -235,8 +262,9 @@
           <li><a class="flex items-center justify-between rounded-lg px-3 py-3 text-sm font-medium text-ink-2 hover:bg-surface-2 hover:text-ink" href="#method">Method <i class="fa-solid fa-arrow-right text-xs text-muted" aria-hidden="true"></i></a></li>
           <li><a class="flex items-center justify-between rounded-lg px-3 py-3 text-sm font-medium text-ink-2 hover:bg-surface-2 hover:text-ink" href="#projects">Projects <i class="fa-solid fa-arrow-right text-xs text-muted" aria-hidden="true"></i></a></li>
           <li><a class="flex items-center justify-between rounded-lg px-3 py-3 text-sm font-medium text-ink-2 hover:bg-surface-2 hover:text-ink" href="#next">Next <i class="fa-solid fa-arrow-right text-xs text-muted" aria-hidden="true"></i></a></li>
+          <li><a class="flex items-center justify-between rounded-lg px-3 py-3 text-sm font-medium text-ink-2 hover:bg-surface-2 hover:text-ink" href="#fund">Fund <i class="fa-solid fa-arrow-right text-xs text-muted" aria-hidden="true"></i></a></li>
           <li><a class="flex items-center justify-between rounded-lg px-3 py-3 text-sm font-medium text-ink-2 hover:bg-surface-2 hover:text-ink" href="#faq">FAQ <i class="fa-solid fa-arrow-right text-xs text-muted" aria-hidden="true"></i></a></li>
-          <li><a class="flex items-center justify-between rounded-lg px-3 py-3 text-sm font-medium text-ink-2 hover:bg-surface-2 hover:text-ink" href="https://discord.gg/zwP8aP65R">Discord <i class="fa-solid fa-arrow-right text-xs text-muted" aria-hidden="true"></i></a></li>
+          <li><a class="flex items-center justify-between rounded-lg px-3 py-3 text-sm font-medium text-ink-2 hover:bg-surface-2 hover:text-ink" href="https://discord.gg/jZYA3r27tG">Discord <i class="fa-solid fa-arrow-right text-xs text-muted" aria-hidden="true"></i></a></li>
           <li class="mt-1"><a class="btn btn-primary w-full" href="https://github.com/occupysaas"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></li>
         </ul>
       </div>
@@ -262,14 +290,18 @@
           </div>
           <p class="mt-5 flex flex-wrap items-center gap-x-2 gap-y-1 font-mono text-xs text-muted">
             <span class="inline-flex items-center gap-1.5 text-brand"><i class="fa-solid fa-rocket" aria-hidden="true"></i> New</span>
-            <a class="font-medium text-ink underline decoration-brand/40 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0-rc.1">ZeroAuthy v1.0.0-rc.1 is out</a>
+            <a class="font-medium text-ink underline decoration-brand/40 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0">ZeroAuthy 1.0 is out</a>
+            <span aria-hidden="true">/</span>
+            <a class="font-medium text-ink underline decoration-brand/40 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/salescompel/releases/tag/v0.1.1">SalesCompel is in beta</a>
+            <span aria-hidden="true">/</span>
+            <a class="font-medium text-ink underline decoration-brand/40 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/gidora/releases/tag/v1.0.0-rc.2">Gidora 1.0.0-rc.2 is ready to use</a>
           </p>
           <p class="mt-3 font-mono text-xs tracking-[0.16em] text-muted">EST. OCTOBER 2026 / APACHE-2.0</p>
         </div>
 
         <div class="relative mx-auto w-full max-w-[520px] lg:max-w-none">
           <div class="rounded-xl bg-[#f4f1ea] p-4 sm:p-6">
-            <img src="assets/img/logo.png" alt="A raised fist holds a laptop above a crowd of protesters and SaaS skyscrapers. The OccupySaaS wordmark sits below." width="1000" height="1000" fetchpriority="high" decoding="async" class="h-auto w-full rounded-lg">
+            <img src="assets/img/logo.webp" alt="A raised fist holds a laptop above a crowd of protesters and SaaS skyscrapers. The OccupySaaS wordmark sits below." width="1000" height="1000" fetchpriority="high" decoding="async" class="h-auto w-full rounded-lg">
           </div>
           <div class="absolute -bottom-5 left-5 rotate-[-4deg] rounded-lg border border-[#121215]/10 bg-brand-solid px-4 py-3 text-white sm:left-8">
             <span class="block font-mono text-[10px] uppercase tracking-[0.18em]">We are the</span>
@@ -471,11 +503,11 @@
     <section id="projects" class="section-screen wrap py-16 sm:py-24">
       <div class="reveal max-w-3xl">
         <h2 class="display h2 text-ink">
-          Two towers <span class="text-brand">occupied.</span>
+          Four towers <span class="text-brand">occupied.</span>
         </h2>
         <p class="mt-5 text-lg leading-8 text-ink-2">
-          Identity and CRM: the two subscriptions almost every company pays for and almost nobody loves. ZeroAuthy has shipped
-          its first release candidate, SalesCompel is still early, and both welcome contributors today.
+          Identity, CRM, e-signatures and issue tracking: subscriptions almost every company pays for and almost nobody loves.
+            ZeroAuthy 1.0 is stable, SalesCompel is a usable beta, Gidora is a usable 1.0 release candidate, SignXLine is an early preview, and all four welcome contributors today.
         </p>
       </div>
 
@@ -485,15 +517,16 @@
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
                 <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
-                  <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Release candidate
+                  <i class="fa-solid fa-circle-check" aria-hidden="true"></i> Stable · v1.0.0
                 </span>
                 <span class="font-mono text-[11px] text-muted">Go</span>
                 <span class="font-mono text-[11px] text-muted">Replaces <s class="text-ink-2 decoration-brand decoration-2">Auth0</s></span>
               </div>
               <h3 class="display h3 mt-2 text-ink">Zero<span class="text-brand">Authy</span></h3>
               <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
-                A self-hostable identity server that speaks the Auth0 APIs. Point an existing Auth0 SDK at a ZeroAuthy tenant
-                domain and log in.
+                A self-hostable identity server that speaks the Auth0 APIs. Point an existing Auth0 SDK at a ZeroAuthy
+                tenant domain and log in. Version 1.0 is the first stable release and covers what most Auth0
+                tenants use.
               </p>
               <div class="mt-4 flex flex-wrap gap-2">
                 <span class="tag">SQLite</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span><span class="tag">gRPC plugins</span><span class="tag">Apache-2.0</span>
@@ -504,34 +537,33 @@
                 </summary>
                 <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
                   <ul class="grid gap-1.5 sm:grid-cols-2">
-                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> Authentication API, hosted login, MFA and passwordless</li>
-                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> Management API and admin console</li>
-                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> OpenID Certified: Basic, Config and Form Post OP</li>
-                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> Tested with node-auth0, the Auth0 CLI, Deploy CLI, auth0-react, nextjs-auth0 and more</li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Authentication API, hosted login, MFA, passkeys &amp; passwordless</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>SAML, WS-Federation, enterprise connections &amp; SCIM</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Management API &amp; admin console</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>OpenID Certified: Basic, Config &amp; Form Post OP</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Tested with node-auth0, the Auth0 CLI &amp; Deploy CLI, auth0-react, nextjs-auth0 &amp; more</span></li>
                   </ul>
                   <p>
-                    <strong class="font-semibold text-ink">Not in this release:</strong> WebAuthn, passkeys, SAML, WS-Federation, enterprise directories,
-                    CIBA, JAR and token exchange.
-                    <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0-rc.1/docs/compatibility.md">Full compatibility notes</a>
+                    <strong class="font-semibold text-ink">Not in this release:</strong> Guardian push and Duo, implicit and hybrid flows, front-channel logout, mutual TLS, a native LDAP bind and Classic Login.
+                <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0/docs/compatibility.md">Full compatibility notes</a>
                   </p>
-<pre class="term"><span class="c"># try the release candidate (self-signed TLS, for testing only)</span>
+<pre class="term"><span class="c"># try it (self-signed TLS, for testing only)</span>
 <span class="p">$ </span>docker run -d --name zeroauthy -p 8443:8443 \
   -v zeroauthy-data:/data \
   -e ZEROAUTHY_SERVER__LISTEN=:8443 \
-  -e ZEROAUTHY_SERVER__SYSTEM_HOST=localhost:8443 \
+  -e ZEROAUTHY_SERVER__SYSTEM_HOST=system.localhost:8443 \
   -e ZEROAUTHY_SERVER__TLS_SELF_SIGNED=true \
   -e ZEROAUTHY_SERVER__TLS_SELF_SIGNED_CA_FILE=/data/ca.pem \
   -e ZEROAUTHY_SECURITY__MASTER_KEY="$(openssl rand -base64 32)" \
-  -e <!--email_off-->ZEROAUTHY_BOOTSTRAP__ADMIN_EMAIL=you@example.com<!--/email_off--> \
-  ghcr.io/occupysaas/zeroauthy:1.0.0-rc.1</pre>
+  ghcr.io/occupysaas/zeroauthy:1.0.0
+<span class="c"># prints a one-time link for your console account</span>
+<span class="p">$ </span>docker exec zeroauthy zeroauthy admin create --email <!--email_off-->you@example.com<!--/email_off--></pre>
                 </div>
               </details>
             </div>
             <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
-              <a class="btn btn-primary" href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0-rc.1">Get v1.0.0-rc.1</a>
-              <a class="btn btn-secondary" href="https://github.com/occupysaas/zeroauthy">
-                GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="zeroauthy">313</span>
-              </a>
+              <a class="btn btn-primary" href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0">Get v1.0.0</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/zeroauthy">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="zeroauthy">751</span></a>
               <a class="btn btn-secondary" href="https://github.com/occupysaas/zeroauthy/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
             </div>
           </div>
@@ -542,15 +574,16 @@
             <div class="min-w-0">
               <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
                 <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
-                  <i class="fa-solid fa-code-branch" aria-hidden="true"></i> Early, in the open
+                  <i class="fa-solid fa-flask" aria-hidden="true"></i> Beta · v0.1.1
                 </span>
                 <span class="font-mono text-[11px] text-muted">Go / Vue / TypeScript</span>
                 <span class="font-mono text-[11px] text-muted">Replaces <s class="text-ink-2 decoration-brand decoration-2">Salesforce</s></span>
               </div>
               <h3 class="display h3 mt-2 text-ink">Sales<span class="text-brand">Compel</span></h3>
               <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
-                A free, open-source Salesforce replacement with a tenant-isolated Go/PostgreSQL core, a Vue record editor, and a
-                compatibility laboratory.
+                A self-hosted sales CRM that speaks the Salesforce APIs, so the Salesforce CLI, JSforce and
+                simple-salesforce connect to it. We put it at about 50% parity with Salesforce, and it is already
+                very usable for new teams and simple orgs.
               </p>
               <div class="mt-4 flex flex-wrap gap-2">
                 <span class="tag">PostgreSQL</span><span class="tag">Multi-tenant</span><span class="tag">REST</span><span class="tag">i18n</span><span class="tag">Apache-2.0</span>
@@ -561,27 +594,129 @@
                 </summary>
                 <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
                   <ul class="grid gap-1.5 sm:grid-cols-2">
-                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> Persistent Account and Contact CRUD</li>
-                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> Object describe and limited queries</li>
-                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> External-ID upsert and bearer authentication</li>
-                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> OpenAPI 3.2 REST contract and offline test lab</li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Leads, accounts, opportunities, quotes, campaigns &amp; forecasts</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Reports &amp; dashboards, in five languages</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>OAuth, REST, SOQL, Bulk API 2.0, and parts of SOAP &amp; the Metadata API</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Custom objects, formulas, validation rules, sharing, flows &amp; approvals</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Migration tools with a dry run that names what won't carry over</span></li>
                   </ul>
                   <p>
-                    <strong class="font-semibold text-ink">Still early:</strong> the README lists exactly which features work today.
-                    <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/salescompel">Read the project README</a>
+                    <strong class="font-semibold text-ink">Not in this release:</strong> Apex, Lightning components, Aura and Visualforce don't run, flows run in part, and service, contract and order objects are missing.
+                <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/salescompel/blob/v0.1.1/docs/compatibility.md">Full compatibility notes</a>
                   </p>
-<pre class="term"><span class="c"># run the compatibility laboratory</span>
-<span class="p">$ </span>npm ci --prefix compat/clients/node --ignore-scripts
-<span class="p">$ </span>npm --prefix compat/clients/node run check</pre>
+<pre class="term"><span class="c"># try it on your own machine</span>
+<span class="p">$ </span>git clone https://github.com/occupysaas/salescompel.git
+<span class="p">$ </span>cd salescompel
+<span class="p">$ </span>cp .env.example .env   <span class="c"># then fill in every password</span>
+<span class="p">$ </span>docker compose up -d</pre>
                 </div>
               </details>
             </div>
             <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
-              <a class="btn btn-primary" href="https://github.com/occupysaas/salescompel">Explore SalesCompel</a>
-              <a class="btn btn-secondary" href="https://github.com/occupysaas/salescompel">
-                GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="salescompel">270</span>
-              </a>
+              <a class="btn btn-primary" href="https://github.com/occupysaas/salescompel/releases/tag/v0.1.1">Get v0.1.1</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/salescompel">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="salescompel">692</span></a>
               <a class="btn btn-secondary" href="https://github.com/occupysaas/salescompel/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="grid gap-5 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
+                  <i class="fa-solid fa-code-branch" aria-hidden="true"></i> Preview · v0.1.0-rc.2
+                </span>
+                <span class="font-mono text-[11px] text-muted">Rust / TypeScript</span>
+                <span class="font-mono text-[11px] text-muted">Replaces <s class="text-ink-2 decoration-brand decoration-2">DocuSign</s></span>
+              </div>
+              <h3 class="display h3 mt-2 text-ink">Sign<span class="text-brand">XLine</span></h3>
+              <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
+                An e-signature platform that is wire-compatible with the DocuSign eSignature REST API v2.1. An app built
+                on DocuSign's official eSignature SDKs should only need a new OAuth base path, REST base path and
+                credentials. The second preview signs envelopes from start to finish. It is not ready for production use.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">SQLite</span><span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">e-signature</span><span class="tag">Apache-2.0</span>
+              </div>
+              <details class="project-details mt-4">
+                <summary class="flex w-fit cursor-pointer list-none items-center gap-2 font-mono text-xs font-semibold text-brand">
+                  <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i> Compatibility and install
+                </summary>
+                <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Signing on computers &amp; phones, by email or embedded in your app</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Sealed PDFs with a certificate of completion</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>OAuth, envelopes, 18 tab types &amp; Connect webhooks</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Tested with DocuSign's own Node, Python, Java &amp; C# examples, unchanged</span></li>
+                  </ul>
+                  <p>
+                    <strong class="font-semibold text-ink">Not in this release:</strong> templates, in-person signing, signing groups, and SMS or ID checks.
+                <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/signxline/blob/main/docs/compat/matrix.md">Compatibility matrix</a>
+                  </p>
+<pre class="term"><span class="c"># build and test from source</span>
+<span class="p">$ </span>make dev
+<span class="p">$ </span>make test</pre>
+                </div>
+              </details>
+            </div>
+            <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
+              <a class="btn btn-primary" href="https://github.com/occupysaas/signxline/releases/tag/v0.1.0-rc.2">Get v0.1.0-rc.2</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/signxline">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="signxline">14</span></a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/signxline/blob/main/docs/paths/README.md">Claim a path</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/signxline/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="grid gap-5 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
+                  <i class="fa-solid fa-rocket" aria-hidden="true"></i> Release candidate · v1.0.0-rc.2
+                </span>
+                <span class="font-mono text-[11px] text-muted">Go / Vue / TypeScript</span>
+                <span class="font-mono text-[11px] text-muted">Replaces <s class="text-ink-2 decoration-brand decoration-2">Jira</s></span>
+              </div>
+              <h3 class="display h3 mt-2 text-ink">Gid<span class="text-brand">ora</span></h3>
+              <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
+                A self-hosted issue tracker that aims to work with clients written for the Jira Cloud REST API. We put it at
+                about 75% feature parity with Jira, and it is usable today. Version 1.0 is now at its second release candidate.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">JQL</span><span class="tag">i18n</span><span class="tag">Apache-2.0</span>
+              </div>
+              <details class="project-details mt-4">
+                <summary class="flex w-fit cursor-pointer list-none items-center gap-2 font-mono text-xs font-semibold text-brand">
+                  <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i> Compatibility and install
+                </summary>
+                <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Projects, epics, sub-tasks, boards, backlogs &amp; sprints</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Custom workflows, fields, permission schemes &amp; automation rules</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>JQL search, reports, dashboards &amp; time tracking</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Import from Jira Cloud, webhooks &amp; OAuth</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Single sign-on with OpenID Connect, such as ZeroAuthy</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>31 interface languages, and tested with the unmodified jira-cli</span></li>
+                  </ul>
+                  <p>
+                    <strong class="font-semibold text-ink">Not in this release:</strong> about a quarter of the Jira REST API, an app marketplace, boards across several projects, release reports and tables in the text editor.
+                <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/gidora/blob/main/docs/known-gaps.md">Known gaps</a>
+                  </p>
+<pre class="term"><span class="c"># start it, then load the demo (it prints how to sign in)</span>
+<span class="p">$ </span>mkdir gidora &amp;&amp; cd gidora
+<span class="p">$ </span>curl -fsSLO https://raw.githubusercontent.com/occupysaas/gidora/v1.0.0-rc.2/compose.yaml
+<span class="p">$ </span>echo GIDORA_VERSION=1.0.0-rc.2 &gt; .env
+<span class="p">$ </span>docker compose up -d
+<span class="p">$ </span>docker compose run --rm gidora demo</pre>
+                </div>
+              </details>
+            </div>
+            <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
+              <a class="btn btn-primary" href="https://github.com/occupysaas/gidora/releases/tag/v1.0.0-rc.2">Get v1.0.0-rc.2</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/gidora">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="gidora">0</span></a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/gidora/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
             </div>
           </div>
         </article>
@@ -598,9 +733,11 @@
         </p>
         <div class="mx-auto mt-8 max-w-4xl overflow-hidden rounded-xl border border-white/15 bg-[#121215]">
           <div class="aspect-video">
-            <iframe class="h-full w-full" src="https://www.youtube-nocookie.com/embed/lqOAgItOueU" title="OccupySaaS theme video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe class="h-full w-full" src="https://www.youtube-nocookie.com/embed/IRBkORgGIHE" title="I built ZeroAuthy, a free alternative to Auth0, in 44 days using Anthropic Claude &amp; OpenAI Codex" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
         </div>
+        <p class="marker mx-auto mt-8 max-w-3xl text-balance text-2xl sm:text-3xl">How I rebuilt Auth0 in 44 days, and how to clone anything, clean-room style.</p>
+        <p class="mt-3 font-mono text-sm"><a class="underline underline-offset-4 hover:text-[#121215]" href="https://www.youtube.com/watch?v=lqOAgItOueU" rel="noopener" target="_blank">Watch our original theme video &rarr;</a> <span aria-hidden="true">/</span> <a class="underline underline-offset-4 hover:text-[#121215]" href="https://www.youtube.com/watch?v=1pDum04a4V8" rel="noopener" target="_blank">Ram Altman's Christmas Song &rarr;</a></p>
       </div>
     </section>
 
@@ -618,22 +755,27 @@
           <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
             <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
             <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">Identity &amp; Auth</h3>
-            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">ZeroAuthy, an Auth0-compatible login, token and tenant server.</p>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">ZeroAuthy &mdash; Auth0-compatible login, tokens and tenants.</p>
           </article>
           <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
             <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
             <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">CRM</h3>
-            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">SalesCompel, Salesforce-compatible records and a REST API.</p>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">SalesCompel &mdash; a Salesforce-compatible sales CRM and APIs.</p>
+          </article>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">E-signatures</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">SignXLine &mdash; DocuSign-compatible eSignature REST API.</p>
+          </article>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">Issue Tracking</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">Gidora &mdash; boards, sprints and JQL with a Jira-compatible API.</p>
           </article>
           <article class="card reveal p-6">
             <p class="flex items-center gap-2 font-mono text-[11px] text-muted"><i class="fa-regular fa-circle" aria-hidden="true"></i> Proposed</p>
             <h3 class="h4 mt-4 font-bold text-ink">Docs &amp; Wikis</h3>
             <p class="mt-2 text-sm leading-6 text-ink-2">Team knowledge bases that do not lock your writing behind a seat licence.</p>
-          </article>
-          <article class="card reveal p-6">
-            <p class="flex items-center gap-2 font-mono text-[11px] text-muted"><i class="fa-regular fa-circle" aria-hidden="true"></i> Proposed</p>
-            <h3 class="h4 mt-4 font-bold text-ink">Issue Tracking</h3>
-            <p class="mt-2 text-sm leading-6 text-ink-2">Tickets, sprints and boards with a compatible API for existing integrations.</p>
           </article>
           <article class="card reveal p-6">
             <p class="flex items-center gap-2 font-mono text-[11px] text-muted"><i class="fa-regular fa-circle" aria-hidden="true"></i> Proposed</p>
@@ -722,11 +864,47 @@
             <strong class="mt-1 block text-base font-semibold text-ink">SalesCompel joins the occupation</strong>
             <p class="mt-1 text-sm leading-6 text-ink-2">The second tower. More to come, decided in the open.</p>
           </li>
-          <li class="relative pl-6 sm:pl-8">
-            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full bg-brand-solid" aria-hidden="true"></span>
+          <li class="relative pb-7 pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full border-2 border-line bg-surface" aria-hidden="true"></span>
             <time class="font-mono text-xs text-brand" datetime="2026-11-04">4 Nov 2026</time>
             <strong class="mt-1 block text-base font-semibold text-ink">ZeroAuthy v1.0.0-rc.1</strong>
             <p class="mt-1 text-sm leading-6 text-ink-2">The first release candidate: binaries and a container image anyone can run today.</p>
+          </li>
+          <li class="relative pb-7 pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full border-2 border-line bg-surface" aria-hidden="true"></span>
+            <time class="font-mono text-xs text-brand" datetime="2026-11-07">7 Nov 2026</time>
+            <strong class="mt-1 block text-base font-semibold text-ink">SignXLine joins the occupation</strong>
+            <p class="mt-1 text-sm leading-6 text-ink-2">The third tower: a clean-room, Rust rebuild of the e-signature API.</p>
+          </li>
+          <li class="relative pb-7 pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full border-2 border-line bg-surface" aria-hidden="true"></span>
+            <time class="font-mono text-xs text-brand" datetime="2026-12-07">7 Dec 2026</time>
+            <strong class="mt-1 block text-base font-semibold text-ink">ZeroAuthy v1.0.0-rc.3.2</strong>
+            <p class="mt-1 text-sm leading-6 text-ink-2">Passkeys, SAML, WS-Federation and more since rc.1, plus accessibility fixes in the console and hosted login.</p>
+          </li>
+          <li class="relative pb-7 pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full border-2 border-line bg-surface" aria-hidden="true"></span>
+            <time class="font-mono text-xs text-brand" datetime="2026-12-23">23 Dec 2026</time>
+            <strong class="mt-1 block text-base font-semibold text-ink">ZeroAuthy 1.0.0</strong>
+            <p class="mt-1 text-sm leading-6 text-ink-2">The first stable release, with a promise about what won't break in 1.x.</p>
+          </li>
+          <li class="relative pb-7 pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full border-2 border-line bg-surface" aria-hidden="true"></span>
+            <time class="font-mono text-xs text-brand" datetime="2026-12-24">24 Dec 2026</time>
+            <strong class="mt-1 block text-base font-semibold text-ink">SalesCompel 0.1.0</strong>
+            <p class="mt-1 text-sm leading-6 text-ink-2">The first release: a sales CRM in the browser that Salesforce clients can connect to.</p>
+          </li>
+          <li class="relative pb-7 pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full border-2 border-line bg-surface" aria-hidden="true"></span>
+            <time class="font-mono text-xs text-brand" datetime="2026-12-25">25 Dec 2026</time>
+            <strong class="mt-1 block text-base font-semibold text-ink">Gidora joins the occupation</strong>
+            <p class="mt-1 text-sm leading-6 text-ink-2">The fourth tower: an issue tracker that follows the Jira Cloud REST API. SignXLine's second preview, with signing from start to finish, is out too.</p>
+          </li>
+          <li class="relative pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full bg-brand-solid" aria-hidden="true"></span>
+            <time class="font-mono text-xs text-brand" datetime="2026-12-28">28 Dec 2026</time>
+            <strong class="mt-1 block text-base font-semibold text-ink">Gidora v1.0.0-rc.2</strong>
+            <p class="mt-1 text-sm leading-6 text-ink-2">The second release candidate of 1.0: usable, at about 75% feature parity with Jira.</p>
           </li>
         </ol>
       </div>
@@ -764,12 +942,45 @@
 
         <div class="mt-10 flex flex-wrap justify-center gap-3">
           <a class="btn btn-primary" href="https://github.com/occupysaas">Join on GitHub <i class="fa-brands fa-github" aria-hidden="true"></i></a>
-          <a class="btn btn-on-dark" href="https://discord.gg/zwP8aP65R">Join on Discord <i class="fa-brands fa-discord" aria-hidden="true"></i></a>
-          <a class="btn btn-on-dark" href="https://buymeacoffee.com/occupysaas">Donate <i class="fa-solid fa-mug-hot" aria-hidden="true"></i></a>
+          <a class="btn btn-on-dark" href="https://discord.gg/jZYA3r27tG">Join on Discord <i class="fa-brands fa-discord" aria-hidden="true"></i></a>
+          <a class="btn btn-on-dark" href="#fund">Fund the occupation <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i></a>
           <a class="btn btn-on-dark" href="https://github.com/occupysaas/website/issues/new?title=Target%20proposal%3A%20">Propose a target</a>
         </div>
       </div>
       <div class="crowd h-20 invert opacity-30 sm:h-28" aria-hidden="true"></div>
+    </section>
+
+    <section id="fund" class="section-screen bg-surface">
+      <div class="wrap py-16 sm:py-24">
+      <div class="reveal max-w-3xl">
+        <h2 class="display h2 text-ink">Chip in for the <span class="text-brand">picket line.</span></h2>
+        <p class="mt-5 text-lg leading-8 text-ink-2">
+          The occupation runs on laid-off engineers. Donations support the collective doing the work.
+            Give a little or give a lot &mdash; on whichever platform you trust.
+        </p>
+      </div>
+      <div class="mt-10 grid gap-5 md:grid-cols-3">
+        <article class="card reveal flex flex-col items-start p-6 sm:p-7">
+          <p class="font-mono text-xs font-medium text-brand">Small &amp; quick</p>
+          <h3 class="h4 mt-4 font-bold text-ink">Buy Me a Coffee</h3>
+          <p class="mb-6 mt-2 text-sm leading-6 text-ink-2">The easiest way to drop a few dollars. Best for small one-off tips; it takes the biggest cut of what you give.</p>
+          <a class="btn btn-secondary mt-auto" href="https://buymeacoffee.com/occupysaas">Buy us a coffee</a>
+        </article>
+        <article class="card reveal flex flex-col items-start p-6 sm:p-7">
+          <p class="font-mono text-xs font-medium text-brand">Fundraiser</p>
+          <h3 class="h4 mt-4 font-bold text-ink">GoFundMe</h3>
+          <p class="mb-6 mt-2 text-sm leading-6 text-ink-2">Our main fundraiser for the laid-off tech worker collective. A good home for larger donations.</p>
+          <a class="btn btn-primary mt-auto" href="https://www.gofundme.com/f/support-a-laidoff-tech-worker-collective">Give on GoFundMe</a>
+        </article>
+        <article class="card reveal flex flex-col items-start p-6 sm:p-7">
+          <p class="font-mono text-xs font-medium text-brand">Fundraiser</p>
+          <h3 class="h4 mt-4 font-bold text-ink">GiveSendGo</h3>
+          <p class="mb-6 mt-2 text-sm leading-6 text-ink-2">The same fundraiser on a different platform, for anyone who would rather not use GoFundMe.</p>
+          <a class="btn btn-primary mt-auto" href="https://www.givesendgo.com/occupysaas">Give on GiveSendGo</a>
+        </article>
+      </div>
+      <p class="mt-6 max-w-3xl text-sm text-muted">Why two fundraisers? Some people won't use one platform or the other. We'd rather take your support wherever you're comfortable giving it.</p>
+      </div>
     </section>
 
     <section id="faq" class="section-screen wrap py-16 sm:py-24">
@@ -780,7 +991,7 @@
             Straight answers about the method, the licence and what is ready today.
           </p>
           <p class="mt-4 text-sm text-muted">
-            Still unsure? <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://discord.gg/zwP8aP65R">Ask in Discord</a>.
+            Still unsure? <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://discord.gg/jZYA3r27tG">Ask in Discord</a>.
           </p>
         </div>
 
@@ -837,7 +1048,7 @@
             </summary>
             <div class="max-w-[70ch] pb-5 pr-0 text-sm leading-7 text-ink-2 sm:pr-8">
               <p>Nothing is wrong with Rust, and we are not against it. Go was picked for the first projects because it makes the one-file, container-friendly drop-in the default with very little build setup. Rust can get there too; Go just gets there more simply for the kind of servers we are building.</p>
-              <p class="mt-3">Rust recreations of these projects are welcome. They just have not been made yet. The specs, API contracts and compatibility tests are language-neutral, so a Rust port can be checked against the same SDKs. If you want to start one, <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/website/issues/new?title=Rust%20port%3A%20">open an issue</a> and say which project.</p>
+              <p class="mt-3">Rust recreations of these projects are welcome. SignXLine is already built in Rust. The specs, API contracts and compatibility tests are language-neutral, so a Rust port can be checked against the same SDKs. If you want to start one, <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/website/issues/new?title=Rust%20port%3A%20">open an issue</a> and say which project.</p>
             </div>
           </details>
           <details class="group border-b border-line">
@@ -846,7 +1057,14 @@
               <i class="fa-solid fa-plus shrink-0 text-sm text-brand transition-transform duration-200 group-open:rotate-45" aria-hidden="true"></i>
             </summary>
             <div class="max-w-[70ch] pb-5 pr-0 text-sm leading-7 text-ink-2 sm:pr-8">
-              <p>Not yet. ZeroAuthy's first release candidate, v1.0.0-rc.1, is an early preview, and its <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0-rc.1/docs/compat/matrix.md">compatibility matrix</a> lists the gaps. SalesCompel is earlier still, and its README says exactly which features work today. Try them, break them, and file issues.</p>
+              <p>It depends on the project. ZeroAuthy 1.0 is a stable release; read its
+              <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0/docs/compatibility.md">compatibility notes</a> for the gaps first.
+              SalesCompel is a beta at about 50% parity with Salesforce: very usable for new teams and simple orgs, but check its
+              <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/salescompel/blob/v0.1.1/docs/compatibility.md">compatibility notes</a> before you move an org.
+              Gidora is a 1.0 release candidate at about 75% feature parity with Jira: usable today, but check its
+              <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/gidora/blob/main/docs/known-gaps.md">known gaps</a> before you move a team.
+              SignXLine is an early preview and not ready for production.
+              Try them, break them, and file issues.</p>
             </div>
           </details>
           <details class="group">
@@ -876,8 +1094,8 @@
           </p>
           <div class="mt-5 flex items-center gap-2">
             <a class="grid h-9 w-9 place-items-center rounded-lg border border-[#2a2a31] text-[#f4f1ea] transition hover:bg-[#1c1c21]" href="https://github.com/occupysaas" aria-label="OccupySaaS on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-            <a class="grid h-9 w-9 place-items-center rounded-lg border border-[#2a2a31] text-[#f4f1ea] transition hover:bg-[#1c1c21]" href="https://discord.gg/zwP8aP65R" aria-label="OccupySaaS on Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a>
-            <a class="grid h-9 w-9 place-items-center rounded-lg border border-[#2a2a31] text-[#f4f1ea] transition hover:bg-[#1c1c21]" href="https://buymeacoffee.com/occupysaas" aria-label="Donate via Buy Me a Coffee"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></a>
+            <a class="grid h-9 w-9 place-items-center rounded-lg border border-[#2a2a31] text-[#f4f1ea] transition hover:bg-[#1c1c21]" href="https://discord.gg/jZYA3r27tG" aria-label="OccupySaaS on Discord"><i class="fa-brands fa-discord" aria-hidden="true"></i></a>
+            <a class="grid h-9 w-9 place-items-center rounded-lg border border-[#2a2a31] text-[#f4f1ea] transition hover:bg-[#1c1c21]" href="#fund" aria-label="Fund the occupation"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></a>
           </div>
         </div>
 
@@ -886,6 +1104,8 @@
           <ul class="mt-4 grid gap-2.5 text-sm">
             <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/zeroauthy">ZeroAuthy</a></li>
             <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/salescompel">SalesCompel</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/signxline">SignXLine</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/gidora">Gidora</a></li>
             <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas">All repositories</a></li>
           </ul>
         </div>
@@ -895,8 +1115,8 @@
           <ul class="mt-4 grid gap-2.5 text-sm">
             <li><a class="transition hover:text-[#f4f1ea]" href="#method">Clean-room method</a></li>
             <li><a class="transition hover:text-[#f4f1ea]" href="#next">Occupation map</a></li>
-            <li><a class="transition hover:text-[#f4f1ea]" href="https://discord.gg/zwP8aP65R">Discord community</a></li>
-            <li><a class="transition hover:text-[#f4f1ea]" href="https://buymeacoffee.com/occupysaas">Donate via Buy Me a Coffee</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://discord.gg/jZYA3r27tG">Discord community</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="#fund">Fund the occupation</a></li>
             <li><a class="transition hover:text-[#f4f1ea]" href="https://en.wikipedia.org/wiki/Occupy_Wall_Street">Occupy Wall Street (Wikipedia)</a></li>
             <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/website">Edit this site</a></li>
           </ul>
@@ -919,5 +1139,6 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script src="assets/js/site.js?v=20261111b" defer></script>
+  <script src="assets/js/snow.js?v=20261124" defer></script>
 </body>
 </html>
