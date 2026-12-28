@@ -80,7 +80,7 @@
             <a class="btn btn--ghost" href="#join">Join the occupation</a>
           </div>
           <p class="hero__news">
-            <strong>New:</strong> <a href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0">ZeroAuthy 1.0 is out</a> &middot; <a href="https://github.com/occupysaas/salescompel/releases/tag/v0.1.1">SalesCompel is in beta</a> &middot; <a href="https://github.com/occupysaas/gidora">Gidora joins the occupation</a>
+            <strong>New:</strong> <a href="https://github.com/occupysaas/zeroauthy/releases/tag/v1.0.0">ZeroAuthy 1.0 is out</a> &middot; <a href="https://github.com/occupysaas/salescompel/releases/tag/v0.1.1">SalesCompel is in beta</a> &middot; <a href="https://github.com/occupysaas/gidora/releases/tag/v1.0.0-rc.2">Gidora 1.0.0-rc.2 is ready to use</a>
           </p>
         </div>
         <div class="hero__logo">
@@ -204,7 +204,7 @@
           <h2>Four towers<br><span class="brush">occupied.</span></h2>
           <p class="lede">
             Identity, CRM, e-signatures and issue tracking: subscriptions almost every company pays for and almost nobody loves.
-            ZeroAuthy 1.0 is stable, SalesCompel is a usable beta, SignXLine and Gidora are early previews, and all four welcome contributors today.
+            ZeroAuthy 1.0 is stable, SalesCompel is a usable beta, Gidora is a usable 1.0 release candidate, SignXLine is an early preview, and all four welcome contributors today.
           </p>
         </div>
 
@@ -333,37 +333,39 @@
           </article>
           <article class="project reveal">
             <div class="project__top">
-              <span class="badge">Preview · v0.2.0-rc.1</span>
+              <span class="badge">Release candidate · v1.0.0-rc.2</span>
               <span>Go · Vue · TypeScript</span>
             </div>
             <div class="project__body">
               <h3 class="project__name">Gid<span class="red">ora</span></h3>
               <div class="project__vs">Replaces <s>Jira</s></div>
               <p>
-                An issue tracker that aims to work with clients written for the Jira Cloud REST API. It is an early
-                preview made for feedback, so don't use it for sensitive data or expose it to the internet yet.
+                A self-hosted issue tracker that aims to work with clients written for the Jira Cloud REST API. We put it at
+                about 75% feature parity with Jira, and it is usable today. Version 1.0 is now at its second release candidate.
               </p>
               <ul class="checks">
-                <li>Projects, issues, boards, backlogs &amp; sprints</li>
-                <li>Custom workflows, fields &amp; permission schemes</li>
-                <li>JQL search, attachments &amp; notifications</li>
+                <li>Projects, epics, sub-tasks, boards, backlogs &amp; sprints</li>
+                <li>Custom workflows, fields, permission schemes &amp; automation rules</li>
+                <li>JQL search, reports, dashboards &amp; time tracking</li>
+                <li>Import from Jira Cloud, webhooks &amp; OAuth</li>
                 <li>Single sign-on with OpenID Connect, such as ZeroAuthy</li>
-                <li>Tested with the unmodified jira-cli</li>
+                <li>31 interface languages, and tested with the unmodified jira-cli</li>
               </ul>
               <p class="project__gaps">
-                <strong>Not in this release:</strong> most of the Jira REST API, sub-tasks, issue links, reports, webhooks and Jira import.
+                <strong>Not in this release:</strong> about a quarter of the Jira REST API, an app marketplace, boards across several projects, release reports and tables in the text editor.
                 <a href="https://github.com/occupysaas/gidora/blob/main/docs/known-gaps.md">Known gaps</a>
               </p>
 <pre class="term"><span class="c"># start it, then load the demo (it prints how to sign in)</span>
-<span class="p">$ </span>git clone https://github.com/occupysaas/gidora.git
-<span class="p">$ </span>cd gidora
-<span class="p">$ </span>docker compose up -d --build
+<span class="p">$ </span>mkdir gidora &amp;&amp; cd gidora
+<span class="p">$ </span>curl -fsSLO https://raw.githubusercontent.com/occupysaas/gidora/v1.0.0-rc.2/compose.yaml
+<span class="p">$ </span>echo GIDORA_VERSION=1.0.0-rc.2 &gt; .env
+<span class="p">$ </span>docker compose up -d
 <span class="p">$ </span>docker compose run --rm gidora demo</pre>
               <div class="tags">
                 <span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">JQL</span><span class="tag">i18n</span><span class="tag">Apache-2.0</span>
               </div>
               <div class="project__foot">
-                <a class="btn btn--red" href="https://github.com/occupysaas/gidora/releases/tag/v0.2.0-rc.1">Get v0.2.0-rc.1</a>
+                <a class="btn btn--red" href="https://github.com/occupysaas/gidora/releases/tag/v1.0.0-rc.2">Get v1.0.0-rc.2</a>
                 <a class="btn" href="https://github.com/occupysaas/gidora">View on GitHub <span class="stars"><span aria-hidden="true">★</span> <span data-stars="gidora">0</span> stars</span></a>
                 <a class="btn btn--ghost" href="https://github.com/occupysaas/gidora/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
               </div>
@@ -527,10 +529,15 @@
             <strong>SalesCompel 0.1.0</strong>
             <p>The first release: a sales CRM in the browser that Salesforce clients can connect to.</p>
           </li>
-          <li class="now">
+          <li>
             <time datetime="2026-12-25">25 Dec 2026</time>
             <strong>Gidora joins the occupation</strong>
             <p>The fourth tower: an issue tracker that follows the Jira Cloud REST API. SignXLine's second preview, with signing from start to finish, is out too.</p>
+          </li>
+          <li class="now">
+            <time datetime="2026-12-28">28 Dec 2026</time>
+            <strong>Gidora v1.0.0-rc.2</strong>
+            <p>The second release candidate of 1.0: usable, at about 75% feature parity with Jira.</p>
           </li>
         </ol>
       </div>
@@ -681,7 +688,9 @@
               <a href="https://github.com/occupysaas/zeroauthy/blob/v1.0.0/docs/compatibility.md">compatibility notes</a> for the gaps first.
               SalesCompel is a beta at about 50% parity with Salesforce: very usable for new teams and simple orgs, but check its
               <a href="https://github.com/occupysaas/salescompel/blob/v0.1.1/docs/compatibility.md">compatibility notes</a> before you move an org.
-              SignXLine and Gidora are early previews and not ready for production.
+              Gidora is a 1.0 release candidate at about 75% feature parity with Jira: usable today, but check its
+              <a href="https://github.com/occupysaas/gidora/blob/main/docs/known-gaps.md">known gaps</a> before you move a team.
+              SignXLine is an early preview and not ready for production.
               Try them, break them, and file issues.</p>
             </div>
           </details>
