@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>OccupySaaS: Open-source replacements for the SaaS giants</title>
-  <meta name="description" content="Clean-room, open-source, self-hosted replacements for the SaaS giants: ZeroAuthy (Auth0), SalesCompel (Salesforce), SignXLine (DocuSign) and Gidora (Jira).">
+  <meta name="description" content="Open-source, self-hosted replacements for the SaaS giants: ZeroAuthy (Auth0), SalesCompel (Salesforce), SignXLine (DocuSign), Gidora (Jira), Sophidora (Confluence), Servidora (ServiceNow) and more.">
   <link rel="canonical" href="https://occupysaas.com/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="OccupySaaS">
@@ -43,7 +43,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261228">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261230">
 
   <script>
     (function () {
@@ -145,6 +145,86 @@
               "license": "https://www.apache.org/licenses/LICENSE-2.0",
               "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
             }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Sophidora",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Linux, macOS, Windows",
+              "description": "A self-hosted team wiki that works with programs written for Confluence.",
+              "url": "https://github.com/occupysaas/sophidora",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Servidora",
+              "applicationCategory": "BusinessApplication",
+              "operatingSystem": "Linux, macOS, Windows",
+              "description": "A self-hosted IT service desk that works with programs written for ServiceNow's Table API.",
+              "url": "https://github.com/occupysaas/servidora",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "SereneHR",
+              "applicationCategory": "BusinessApplication",
+              "description": "A self-hosted HR system in early development, made to work with programs written for BambooHR.",
+              "url": "https://github.com/occupysaas/serenehr",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Greetwell",
+              "applicationCategory": "BusinessApplication",
+              "description": "A self-hosted customer support inbox in early development, made to work with programs written for Intercom.",
+              "url": "https://github.com/occupysaas/greetwell",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Whisperwell",
+              "applicationCategory": "BusinessApplication",
+              "description": "A self-hosted team chat in early development, ported from Zulip and meant to replace Slack.",
+              "url": "https://github.com/occupysaas/whisperwell",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "DataWell",
+              "applicationCategory": "BusinessApplication",
+              "description": "A planned self-hosted data workspace on Apache Spark for programs written for the main Databricks APIs.",
+              "url": "https://github.com/occupysaas/datawell",
+              "license": "https://www.apache.org/licenses/LICENSE-2.0",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+            }
           }
         ]
       },
@@ -156,7 +236,7 @@
             "name": "Is this legal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Clean-room reimplementation is a long-established way to build compatible software: you work only from public information and independently write your own code. Interoperating with an API is not the same as copying a product. Each project publishes its clean-room policy and source provenance so anyone can check the work. This page is not legal advice. If you are adopting a project for a business, talk to your own counsel."
+              "text": "Clean-room reimplementation is a long-established way to build compatible software: you work only from public information and independently write your own code. Interoperating with an API is not the same as copying a product. Each project publishes its clean-room policy and source provenance so anyone can check the work. Whisperwell is the exception: it is a port of Zulip, under Zulip's Apache-2.0 license, and publishes a porting policy instead. This page is not legal advice. If you are adopting a project for a business, talk to your own counsel."
             }
           },
           {
@@ -204,7 +284,7 @@
             "name": "Is it production-ready?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "It depends on the project. ZeroAuthy 1.0 is a stable release; read its compatibility notes for the gaps first. SalesCompel is a beta at about 50% parity with Salesforce: very usable for new teams and simple orgs, but check its compatibility notes before you move an org. Gidora is a 1.0 release candidate at about 75% feature parity with Jira: usable today, but check its known gaps before you move a team. SignXLine is an early preview and not ready for production. Try them, break them, and file issues."
+              "text": "It depends on the project. ZeroAuthy 1.0 is a stable release; read its compatibility notes for the gaps first. SalesCompel is a beta at about 50% parity with Salesforce: very usable for new teams and simple orgs, but check its compatibility notes before you move an org. Gidora is a 1.0 release candidate at about 75% feature parity with Jira: usable today, but check its known gaps before you move a team. SignXLine, Sophidora and Servidora are early previews and not ready for production. SereneHR, Greetwell, Whisperwell and DataWell are in early development, without a release. Try them, break them, and file issues."
             }
           },
           {
@@ -295,6 +375,8 @@
             <a class="font-medium text-ink underline decoration-brand/40 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/salescompel/releases/tag/v0.1.1">SalesCompel is in beta</a>
             <span aria-hidden="true">/</span>
             <a class="font-medium text-ink underline decoration-brand/40 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/gidora/releases/tag/v1.0.0-rc.2">Gidora 1.0.0-rc.2 is ready to use</a>
+            <span aria-hidden="true">/</span>
+            <a class="font-medium text-ink underline decoration-brand/40 underline-offset-4 hover:decoration-brand" href="#projects">Six new projects</a>
           </p>
           <p class="mt-3 font-mono text-xs tracking-[0.16em] text-muted">EST. OCTOBER 2026 / APACHE-2.0</p>
         </div>
@@ -404,9 +486,10 @@
             Clean room. AI rebuild. <span class="text-brand">Drop-in.</span>
           </h2>
           <p class="mt-5 text-lg leading-8 text-ink-2">
-            We do not leak, decompile or copy anyone's code. Every project is rebuilt from public documentation and open standards,
+            We do not leak, decompile or copy anyone's code. Our projects are rebuilt from public documentation and open standards,
             with AI doing the heavy lifting on the build side of a strict firewall, then proven compatible against the vendors'
-            own public SDKs.
+            own public SDKs. The one exception is Whisperwell, an openly licensed
+            <a class="font-medium text-ink underline decoration-brand/40 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/whisperwell/blob/main/PORTING.md">port of Zulip</a>.
           </p>
         </div>
 
@@ -503,11 +586,11 @@
     <section id="projects" class="section-screen wrap py-16 sm:py-24">
       <div class="reveal max-w-3xl">
         <h2 class="display h2 text-ink">
-          Four towers <span class="text-brand">occupied.</span>
+          Ten towers <span class="text-brand">occupied.</span>
         </h2>
         <p class="mt-5 text-lg leading-8 text-ink-2">
-          Identity, CRM, e-signatures and issue tracking: subscriptions almost every company pays for and almost nobody loves.
-            ZeroAuthy 1.0 is stable, SalesCompel is a usable beta, Gidora is a usable 1.0 release candidate, SignXLine is an early preview, and all four welcome contributors today.
+          Identity, CRM, e-signatures, issue tracking, wikis, service desks, HR, customer support, team chat and data: subscriptions almost every company pays for and almost nobody loves.
+            ZeroAuthy 1.0 is stable, SalesCompel is a usable beta, Gidora is a usable 1.0 release candidate, and SignXLine, Sophidora and Servidora are early previews. SereneHR, Greetwell, Whisperwell and DataWell have just started. All ten welcome contributors today.
         </p>
       </div>
 
@@ -720,6 +803,295 @@
             </div>
           </div>
         </article>
+
+        <article class="card reveal">
+          <div class="grid gap-5 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
+                  <i class="fa-solid fa-code-branch" aria-hidden="true"></i> Preview · v0.1.0-rc.1
+                </span>
+                <span class="font-mono text-[11px] text-muted">Go / Vue / TypeScript</span>
+                <span class="font-mono text-[11px] text-muted">Replaces <s class="text-ink-2 decoration-brand decoration-2">Confluence</s></span>
+              </div>
+              <h3 class="display h3 mt-2 text-ink">Sophi<span class="text-brand">dora</span></h3>
+              <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
+                A self-hosted team wiki that works with programs written for Confluence and can import your Confluence spaces. The first preview is out to try. It is not ready to rely on.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">CQL-like search</span><span class="tag">i18n</span><span class="tag">Apache-2.0</span>
+              </div>
+              <details class="project-details mt-4">
+                <summary class="flex w-fit cursor-pointer list-none items-center gap-2 font-mono text-xs font-semibold text-brand">
+                  <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i> Compatibility and install
+                </summary>
+                <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Spaces, page trees, templates, labels &amp; version history</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>An editor with tables, panels, code, files &amp; mentions</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Comments, permissions, notifications &amp; search</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Import of Confluence spaces from XML exports</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Confluence Cloud REST API v2 and parts of v1</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Tested with the unmodified md2conf and mark</span></li>
+                  </ul>
+                  <p>
+                    <strong class="font-semibold text-ink">Not in this release:</strong> blog posts, Atlassian's document format, some macros, and any test with an export of self-hosted Confluence.
+                    <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/sophidora/blob/main/docs/known-gaps.md">Known gaps</a>
+                  </p>
+<pre class="term"><span class="c"># start it, then add your account (it asks for a password)</span>
+<span class="p">$ </span>mkdir sophidora &amp;&amp; cd sophidora
+<span class="p">$ </span>curl -fsSLO https://raw.githubusercontent.com/occupysaas/sophidora/v0.1.0-rc.1/compose.yaml
+<span class="p">$ </span>echo SOPHIDORA_VERSION=0.1.0-rc.1 &gt; .env
+<span class="p">$ </span>docker compose up -d
+<span class="p">$ </span>docker compose run --rm sophidora add-user -email <!--email_off-->you@example.com<!--/email_off--> -name "Your name" -admin</pre>
+                </div>
+              </details>
+            </div>
+            <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
+              <a class="btn btn-primary" href="https://github.com/occupysaas/sophidora/releases/tag/v0.1.0-rc.1">Get v0.1.0-rc.1</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/sophidora">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="sophidora">0</span></a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/sophidora/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="grid gap-5 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
+                  <i class="fa-solid fa-code-branch" aria-hidden="true"></i> Preview · v0.1.0-rc.1
+                </span>
+                <span class="font-mono text-[11px] text-muted">Go / Vue / TypeScript</span>
+                <span class="font-mono text-[11px] text-muted">Replaces <s class="text-ink-2 decoration-brand decoration-2">ServiceNow</s></span>
+              </div>
+              <h3 class="display h3 mt-2 text-ink">Servi<span class="text-brand">dora</span></h3>
+              <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
+                A self-hosted IT service desk on a general table engine. Programs written for ServiceNow's Table API work with it. The first preview is out to try. It is not ready to rely on.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">ITSM</span><span class="tag">i18n</span><span class="tag">Apache-2.0</span>
+              </div>
+              <details class="project-details mt-4">
+                <summary class="flex w-fit cursor-pointer list-none items-center gap-2 font-mono text-xs font-semibold text-brand">
+                  <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i> Compatibility and install
+                </summary>
+                <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Incidents, problems, changes &amp; service levels</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>A request catalog with approvals, and a self-service portal</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Your own tables, fields, forms, roles &amp; flows</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Email, reports, dashboards &amp; a configuration map</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Table, Attachment, Aggregate, Import Set &amp; Service Catalog APIs</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Tested with the unmodified PySNC and pysnow</span></li>
+                  </ul>
+                  <p>
+                    <strong class="font-semibold text-ink">Not in this release:</strong> scripting, OAuth for API programs, the Batch API, Scripted REST APIs and import of history.
+                    <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/servidora/blob/main/docs/known-gaps.md">Known gaps</a>
+                  </p>
+<pre class="term"><span class="c"># start it, then add your account (it asks for a password)</span>
+<span class="p">$ </span>mkdir servidora &amp;&amp; cd servidora
+<span class="p">$ </span>curl -fsSLO https://raw.githubusercontent.com/occupysaas/servidora/v0.1.0-rc.1/compose.yaml
+<span class="p">$ </span>echo SERVIDORA_VERSION=0.1.0-rc.1 &gt; .env
+<span class="p">$ </span>docker compose up -d
+<span class="p">$ </span>docker compose run --rm servidora add-user -email <!--email_off-->you@example.com<!--/email_off--> -name "Your name" -admin</pre>
+                </div>
+              </details>
+            </div>
+            <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
+              <a class="btn btn-primary" href="https://github.com/occupysaas/servidora/releases/tag/v0.1.0-rc.1">Get v0.1.0-rc.1</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/servidora">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="servidora">0</span></a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/servidora/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="grid gap-5 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
+                  <i class="fa-solid fa-flask" aria-hidden="true"></i> Alpha · no release yet
+                </span>
+                <span class="font-mono text-[11px] text-muted">Go / Vue / TypeScript</span>
+                <span class="font-mono text-[11px] text-muted">Aims to replace <s class="text-ink-2 decoration-brand decoration-2">BambooHR</s></span>
+              </div>
+              <h3 class="display h3 mt-2 text-ink">Serene<span class="text-brand">HR</span></h3>
+              <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
+                An HR system for US companies with about 20 to 200 people, made to work with programs written for BambooHR. It is in early development: you can build it from source and look around.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">HR</span><span class="tag">Apache-2.0</span>
+              </div>
+              <details class="project-details mt-4">
+                <summary class="flex w-fit cursor-pointer list-none items-center gap-2 font-mono text-xs font-semibold text-brand">
+                  <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i> What works so far
+                </summary>
+                <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Employee records with job, pay &amp; status history</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Directory, org chart &amp; access by role and field</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Time off policies, accrual, requests &amp; approvals</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Holidays, reports, export &amp; a log of changes</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Parts of the API checked with BambooHR's own Python &amp; PHP libraries</span></li>
+                  </ul>
+                  <p>
+                    <strong class="font-semibold text-ink">Not built yet:</strong> performance reviews, custom fields, employee files, hiring, email notifications and import from BambooHR.
+                    <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/serenehr/blob/main/docs/known-gaps.md">Known gaps</a>
+                  </p>
+<pre class="term"><span class="c"># build it from source, then add your account (it asks for a password)</span>
+<span class="p">$ </span>git clone https://github.com/occupysaas/serenehr.git &amp;&amp; cd serenehr
+<span class="p">$ </span>docker compose up -d --build
+<span class="p">$ </span>docker compose run --rm serenehr add-user -email <!--email_off-->you@example.com<!--/email_off--> -name "Your name" -admin</pre>
+                </div>
+              </details>
+            </div>
+            <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
+              <a class="btn btn-primary" href="https://github.com/occupysaas/serenehr/blob/main/docs/paths/README.md">Claim a path</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/serenehr">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="serenehr">1</span></a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/serenehr/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="grid gap-5 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
+                  <i class="fa-solid fa-flask" aria-hidden="true"></i> Alpha · no release yet
+                </span>
+                <span class="font-mono text-[11px] text-muted">Go / Vue / TypeScript</span>
+                <span class="font-mono text-[11px] text-muted">Aims to replace <s class="text-ink-2 decoration-brand decoration-2">Intercom</s></span>
+              </div>
+              <h3 class="display h3 mt-2 text-ink">Greet<span class="text-brand">well</span></h3>
+              <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
+                A customer support inbox made to work with programs written for Intercom. It is in early development: the team's side works, but customers can't write in from a website yet.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">Support</span><span class="tag">Apache-2.0</span>
+              </div>
+              <details class="project-details mt-4">
+                <summary class="flex w-fit cursor-pointer list-none items-center gap-2 font-mono text-xs font-semibold text-brand">
+                  <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i> What works so far
+                </summary>
+                <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>A shared inbox with live updates</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Contacts, companies &amp; conversations</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Teams, assignment, roles &amp; access</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Saved replies, private notes &amp; mentions</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Follows version 2.14 of the Intercom REST API</span></li>
+                  </ul>
+                  <p>
+                    <strong class="font-semibold text-ink">Not built yet:</strong> the website chat widget, email, tickets, the help center, tags, reports and import from Intercom.
+                    <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/greetwell/blob/main/docs/paths/README.md">Roadmap</a>
+                  </p>
+<pre class="term"><span class="c"># build it from source, then add your account (it asks for a password)</span>
+<span class="p">$ </span>git clone https://github.com/occupysaas/greetwell.git &amp;&amp; cd greetwell
+<span class="p">$ </span>docker compose up -d --build
+<span class="p">$ </span>docker compose run --rm greetwell add-user -email <!--email_off-->you@example.com<!--/email_off--> -name "Your name" -admin</pre>
+                </div>
+              </details>
+            </div>
+            <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
+              <a class="btn btn-primary" href="https://github.com/occupysaas/greetwell/blob/main/docs/paths/README.md">Claim a path</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/greetwell">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="greetwell">0</span></a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/greetwell/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="grid gap-5 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
+                  <i class="fa-solid fa-flask" aria-hidden="true"></i> Alpha · no release yet
+                </span>
+                <span class="font-mono text-[11px] text-muted">Go / Vue / TypeScript</span>
+                <span class="font-mono text-[11px] text-muted">Aims to replace <s class="text-ink-2 decoration-brand decoration-2">Slack</s></span>
+              </div>
+              <h3 class="display h3 mt-2 text-ink">Whisper<span class="text-brand">well</span></h3>
+              <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
+                Team chat with topics, built to take Slack's place. Unlike our other projects it is not clean-room: it is a port of the open-source Zulip to Go and Vue. It is in early development: messages work through the API, not in the web app yet.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">PostgreSQL</span><span class="tag">REST</span><span class="tag">Based on Zulip</span><span class="tag">Apache-2.0</span>
+              </div>
+              <details class="project-details mt-4">
+                <summary class="flex w-fit cursor-pointer list-none items-center gap-2 font-mono text-xs font-semibold text-brand">
+                  <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i> What works so far
+                </summary>
+                <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>People, groups, roles &amp; invitations</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Channels, topics &amp; messages through Zulip's API</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Live events for connected programs</span></li>
+                  </ul>
+                  <p>
+                    <strong class="font-semibold text-ink">Not built yet:</strong> reading and writing messages in the web app, search, reactions and files. Slack's API and import from Slack are planned, and nothing written for Slack works yet.
+                    <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/whisperwell/blob/main/docs/compat/coverage.md">Zulip API coverage</a>
+                  </p>
+<pre class="term"><span class="c"># build it from source, then add your account (it asks for a password)</span>
+<span class="p">$ </span>git clone https://github.com/occupysaas/whisperwell.git &amp;&amp; cd whisperwell
+<span class="p">$ </span>docker compose up -d --build
+<span class="p">$ </span>docker compose run --rm whisperwell add-user -email <!--email_off-->you@example.com<!--/email_off--> -name "Your name" -admin</pre>
+                </div>
+              </details>
+            </div>
+            <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
+              <a class="btn btn-primary" href="https://github.com/occupysaas/whisperwell/blob/main/docs/paths/README.md">Claim a path</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/whisperwell">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="whisperwell">0</span></a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/whisperwell/blob/main/PORTING.md">Porting policy</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="grid gap-5 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_13rem] lg:items-start">
+            <div class="min-w-0">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+                <span class="inline-flex items-center gap-2 font-mono text-[11px] font-semibold text-brand">
+                  <i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> Groundwork · no release yet
+                </span>
+                <span class="font-mono text-[11px] text-muted">Go / Vue / TypeScript</span>
+                <span class="font-mono text-[11px] text-muted">Aims to replace <s class="text-ink-2 decoration-brand decoration-2">Databricks</s></span>
+              </div>
+              <h3 class="display h3 mt-2 text-ink">Data<span class="text-brand">Well</span></h3>
+              <p class="mt-2 max-w-3xl text-sm leading-6 text-ink-2">
+                A planned data workspace for small teams: notebooks, SQL, scheduled jobs and a data catalog on top of Apache Spark, for programs written for the main Databricks APIs. Only the groundwork exists so far.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="tag">PostgreSQL</span><span class="tag">Apache Spark</span><span class="tag">Unity Catalog</span><span class="tag">Apache-2.0</span>
+              </div>
+              <details class="project-details mt-4">
+                <summary class="flex w-fit cursor-pointer list-none items-center gap-2 font-mono text-xs font-semibold text-brand">
+                  <i class="fa-solid fa-plus text-[10px]" aria-hidden="true"></i> What works so far
+                </summary>
+                <div class="mt-3 grid gap-3 text-sm leading-6 text-ink-2">
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>Sign-in, people &amp; groups</span></li>
+                    <li class="flex gap-2.5"><i class="fa-solid fa-check mt-0.5 text-brand" aria-hidden="true"></i> <span>A local stack of Spark, Unity Catalog &amp; storage to build on</span></li>
+                  </ul>
+                  <p>
+                    <strong class="font-semibold text-ink">Not built yet:</strong> notebooks, SQL, jobs, tables and the Databricks APIs.
+                    <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/datawell/blob/main/docs/paths/README.md">Roadmap</a>
+                  </p>
+<pre class="term"><span class="c"># build it from source, then add your account (it asks for a password)</span>
+<span class="p">$ </span>git clone https://github.com/occupysaas/datawell.git &amp;&amp; cd datawell
+<span class="p">$ </span>docker compose up -d --build
+<span class="p">$ </span>docker compose run --rm datawell add-user -email <!--email_off-->you@example.com<!--/email_off--> -name "Your name" -admin</pre>
+                </div>
+              </details>
+            </div>
+            <div class="flex flex-wrap gap-2 lg:flex-col lg:items-stretch">
+              <a class="btn btn-primary" href="https://github.com/occupysaas/datawell/blob/main/docs/paths/README.md">Claim a path</a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/datawell">GitHub <span class="text-muted">/</span> <i class="fa-solid fa-star text-brand" aria-hidden="true"></i> <span data-stars="datawell">0</span></a>
+              <a class="btn btn-secondary" href="https://github.com/occupysaas/datawell/blob/main/CLEAN_ROOM.md">Clean-room policy</a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -772,25 +1144,40 @@
             <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">Issue Tracking</h3>
             <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">Gidora &mdash; boards, sprints and JQL with a Jira-compatible API.</p>
           </article>
-          <article class="card reveal p-6">
-            <p class="flex items-center gap-2 font-mono text-[11px] text-muted"><i class="fa-regular fa-circle" aria-hidden="true"></i> Proposed</p>
-            <h3 class="h4 mt-4 font-bold text-ink">Docs &amp; Wikis</h3>
-            <p class="mt-2 text-sm leading-6 text-ink-2">Team knowledge bases that do not lock your writing behind a seat licence.</p>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">Docs &amp; Wikis</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">Sophidora &mdash; a team wiki with a Confluence-compatible API.</p>
           </article>
-          <article class="card reveal p-6">
-            <p class="flex items-center gap-2 font-mono text-[11px] text-muted"><i class="fa-regular fa-circle" aria-hidden="true"></i> Proposed</p>
-            <h3 class="h4 mt-4 font-bold text-ink">Feature Flags</h3>
-            <p class="mt-2 text-sm leading-6 text-ink-2">SDK-compatible flag evaluation you can run next to your own services.</p>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">IT Service Desk</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">Servidora &mdash; incidents, requests and a ServiceNow-compatible Table API.</p>
           </article>
-          <article class="card reveal p-6">
-            <p class="flex items-center gap-2 font-mono text-[11px] text-muted"><i class="fa-regular fa-circle" aria-hidden="true"></i> Proposed</p>
-            <h3 class="h4 mt-4 font-bold text-ink">Observability</h3>
-            <p class="mt-2 text-sm leading-6 text-ink-2">Logs, metrics and traces without per-gigabyte ransom notes.</p>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">HR</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">SereneHR &mdash; employee records and time off, for BambooHR programs. Early days.</p>
           </article>
-          <article class="card reveal p-6">
-            <p class="flex items-center gap-2 font-mono text-[11px] text-muted"><i class="fa-regular fa-circle" aria-hidden="true"></i> Proposed</p>
-            <h3 class="h4 mt-4 font-bold text-ink">Customer Support</h3>
-            <p class="mt-2 text-sm leading-6 text-ink-2">Help desk, inbox and knowledge base, priced at zero agents.</p>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">Customer Support</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">Greetwell &mdash; a shared inbox that follows the Intercom API. Early days.</p>
+          </article>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">Team Chat</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">Whisperwell &mdash; a port of Zulip, out to replace Slack. Early days.</p>
+          </article>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">Data &amp; Analytics</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">DataWell &mdash; notebooks and SQL on Spark, aimed at Databricks. Groundwork so far.</p>
+          </article>
+          <article class="reveal rounded-xl border border-[#2a2a31] bg-[#121215] p-6 text-[#f4f1ea]">
+            <p class="flex items-center gap-2 font-mono text-[11px] text-[#ff636a]"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Occupied</p>
+            <h3 class="h4 mt-4 font-bold text-[#f4f1ea]">Observability</h3>
+            <p class="mt-2 text-sm leading-6 text-[#cbc5b8]">DataWell &mdash; a home for logs and metrics, next to the rest of your data. Groundwork so far.</p>
           </article>
           <a class="group reveal rounded-xl border border-line bg-brand-soft p-6 transition hover:bg-brand-solid" href="https://github.com/occupysaas/website/issues/new?title=Target%20proposal%3A%20&amp;body=Which%20SaaS%20should%20we%20occupy%20next%2C%20and%20why%3F">
             <p class="flex items-center justify-between font-mono text-[11px] text-brand transition group-hover:text-white">
@@ -801,7 +1188,7 @@
             <p class="mt-2 text-sm leading-6 text-ink-2 transition group-hover:text-white">Open an issue and make the case.</p>
           </a>
         </div>
-        <p class="mt-6 text-sm text-muted">Proposed categories are open for discussion, not commitments. Names of existing products are used only to describe compatibility.</p>
+        <p class="mt-6 text-sm text-muted">Names of existing products are used only to describe compatibility.</p>
       </div>
     </section>
 
@@ -900,11 +1287,23 @@
             <strong class="mt-1 block text-base font-semibold text-ink">Gidora joins the occupation</strong>
             <p class="mt-1 text-sm leading-6 text-ink-2">The fourth tower: an issue tracker that follows the Jira Cloud REST API. SignXLine's second preview, with signing from start to finish, is out too.</p>
           </li>
-          <li class="relative pl-6 sm:pl-8">
-            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full bg-brand-solid" aria-hidden="true"></span>
+          <li class="relative pb-7 pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full border-2 border-line bg-surface" aria-hidden="true"></span>
             <time class="font-mono text-xs text-brand" datetime="2026-12-28">28 Dec 2026</time>
             <strong class="mt-1 block text-base font-semibold text-ink">Gidora v1.0.0-rc.2</strong>
             <p class="mt-1 text-sm leading-6 text-ink-2">The second release candidate of 1.0: usable, at about 75% feature parity with Jira.</p>
+          </li>
+          <li class="relative pb-7 pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full border-2 border-line bg-surface" aria-hidden="true"></span>
+            <time class="font-mono text-xs text-brand" datetime="2026-12-29">29 Dec 2026</time>
+            <strong class="mt-1 block text-base font-semibold text-ink">Sophidora and Servidora previews</strong>
+            <p class="mt-1 text-sm leading-6 text-ink-2">A team wiki for Confluence programs and a service desk for ServiceNow programs, each with a first 0.1.0 release candidate.</p>
+          </li>
+          <li class="relative pl-6 sm:pl-8">
+            <span class="absolute -left-[6px] top-1.5 h-3 w-3 rounded-full bg-brand-solid" aria-hidden="true"></span>
+            <time class="font-mono text-xs text-brand" datetime="2026-12-30">30 Dec 2026</time>
+            <strong class="mt-1 block text-base font-semibold text-ink">Ten towers</strong>
+            <p class="mt-1 text-sm leading-6 text-ink-2">SereneHR, Greetwell, Whisperwell and DataWell join the occupation. All four are in early development, in the open.</p>
           </li>
         </ol>
       </div>
@@ -1002,7 +1401,7 @@
               <i class="fa-solid fa-plus shrink-0 text-sm text-brand transition-transform duration-200 group-open:rotate-45" aria-hidden="true"></i>
             </summary>
             <div class="max-w-[70ch] pb-5 pr-0 text-sm leading-7 text-ink-2 sm:pr-8">
-              <p>Clean-room reimplementation is a long-established way to build compatible software: you work only from public information and independently write your own code. Interoperating with an API is not the same as copying a product. Each project publishes its clean-room policy and source provenance so anyone can check the work. This page is not legal advice. If you are adopting a project for a business, talk to your own counsel.</p>
+              <p>Clean-room reimplementation is a long-established way to build compatible software: you work only from public information and independently write your own code. Interoperating with an API is not the same as copying a product. Each project publishes its clean-room policy and source provenance so anyone can check the work. Whisperwell is the exception: it is a port of Zulip, under Zulip's Apache-2.0 license, and publishes a porting policy instead. This page is not legal advice. If you are adopting a project for a business, talk to your own counsel.</p>
             </div>
           </details>
           <details class="group border-b border-line">
@@ -1063,7 +1462,8 @@
               <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/salescompel/blob/v0.1.1/docs/compatibility.md">compatibility notes</a> before you move an org.
               Gidora is a 1.0 release candidate at about 75% feature parity with Jira: usable today, but check its
               <a class="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand" href="https://github.com/occupysaas/gidora/blob/main/docs/known-gaps.md">known gaps</a> before you move a team.
-              SignXLine is an early preview and not ready for production.
+              SignXLine, Sophidora and Servidora are early previews and not ready for production.
+              SereneHR, Greetwell, Whisperwell and DataWell are in early development, without a release.
               Try them, break them, and file issues.</p>
             </div>
           </details>
@@ -1106,6 +1506,12 @@
             <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/salescompel">SalesCompel</a></li>
             <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/signxline">SignXLine</a></li>
             <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/gidora">Gidora</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/sophidora">Sophidora</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/servidora">Servidora</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/serenehr">SereneHR</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/greetwell">Greetwell</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/whisperwell">Whisperwell</a></li>
+            <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas/datawell">DataWell</a></li>
             <li><a class="transition hover:text-[#f4f1ea]" href="https://github.com/occupysaas">All repositories</a></li>
           </ul>
         </div>
